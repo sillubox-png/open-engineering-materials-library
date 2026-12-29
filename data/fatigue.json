@@ -1,0 +1,462 @@
+{
+  "FAB005": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched hourglass hollow 8.1 mm OD, 7 mm ID / v07 | Ground | 130 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 939.1771110357828,
+        "exponent": -0.040427924162835034
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        510.0,
+        1812305.603738303
+      ],
+      [
+        530.0,
+        699857.7624829733
+      ],
+      [
+        650.0,
+        4492.912969582017
+      ]
+    ],
+    "basis": "OEML median fit with right-censored run-outs",
+    "failures": 8,
+    "runouts": 2,
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB005",
+    "tested_amplitude_MPa": [
+      510.0,
+      650.0
+    ]
+  },
+  "FAB006": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched dog-bone hollow 8.1 mm OD, 7 mm ID / v08 | Turned | 100 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 917.0341793657312,
+        "exponent": -0.04023426866642772
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        429.8,
+        75690164.20537531
+      ],
+      [
+        500.0,
+        1762031.9804871578
+      ],
+      [
+        627.1,
+        6326.487812563012
+      ]
+    ],
+    "basis": "OEML median fit with right-censored run-outs",
+    "failures": 7,
+    "runouts": 3,
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB006",
+    "tested_amplitude_MPa": [
+      429.8,
+      627.1
+    ]
+  },
+  "FAB007": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched hourglass hollow 19.7 mm OD, 18 mm ID / v09 | Ground | 164 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 1027.1287910389435,
+        "exponent": -0.03929379528747401
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        500.0,
+        45271159.90478298
+      ],
+      [
+        550.0,
+        4003191.092161076
+      ],
+      [
+        700.0,
+        8648.959389301439
+      ]
+    ],
+    "basis": "OEML median fit with right-censored run-outs",
+    "failures": 7,
+    "runouts": 3,
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB007",
+    "tested_amplitude_MPa": [
+      500.0,
+      700.0
+    ]
+  },
+  "FAB008": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched dog-bone hollow 19.7 mm OD, 18 mm ID / v10 | Turned | 139 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 1450.6810933855088,
+        "exponent": -0.07810493827877309
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        490.0,
+        542164.30537164
+      ],
+      [
+        535.0,
+        176030.07850883098
+      ],
+      [
+        700.0,
+        5634.774669922543
+      ]
+    ],
+    "basis": "OEML median fit with right-censored run-outs",
+    "failures": 9,
+    "runouts": 1,
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB008",
+    "tested_amplitude_MPa": [
+      490.0,
+      700.0
+    ]
+  },
+  "FAB016": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched hourglass hollow 8.1 mm OD, 7 mm ID / v07 | Turned | 130 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 1685.4226592878272,
+        "exponent": -0.08952341453656947
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        490.0,
+        491991.9500280959
+      ],
+      [
+        512.5,
+        297963.16349424067
+      ],
+      [
+        700.0,
+        9155.087760003966
+      ]
+    ],
+    "basis": "OEML median fit with right-censored run-outs",
+    "failures": 10,
+    "runouts": 0,
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB016",
+    "tested_amplitude_MPa": [
+      490.0,
+      700.0
+    ]
+  },
+  "FAB110": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 +QT T46157 | PBS | smooth turned hourglass 6 mm | axial | 13 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 1766.9739838350401,
+        "exponent": -0.08785266523213754
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        450,
+        2887294.014120333
+      ],
+      [
+        500,
+        870256.9494785899
+      ],
+      [
+        750,
+        8614.986336989203
+      ]
+    ],
+    "basis": "OEML median fit with right-censored run-outs",
+    "failures": 11,
+    "runouts": 2,
+    "certificate_MPa": {
+      "yield": 1000,
+      "ultimate": 1097
+    },
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB110",
+    "tested_amplitude_MPa": [
+      450,
+      750
+    ]
+  },
+  "FAB005_table": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched hourglass hollow 8.1 mm OD, 7 mm ID / v07 | Ground | 130 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "table",
+        "points": [
+          {
+            "amplitude": 650.0,
+            "cycles": 13572.049275020347
+          },
+          {
+            "amplitude": 530.0,
+            "cycles": 134984.0044029068
+          },
+          {
+            "amplitude": 510.0,
+            "cycles": 54851217.151352756
+          }
+        ]
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        519.9038372622383,
+        2721036.0044408096
+      ],
+      [
+        530.0,
+        134984.0044029068
+      ],
+      [
+        586.9412236331675,
+        42801.98078472324
+      ]
+    ],
+    "basis": "Alternative OEML bilinear median fit on same specimens",
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB005",
+    "tested_amplitude_MPa": [
+      510.0,
+      650.0
+    ]
+  },
+  "FAB008_table": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched dog-bone hollow 19.7 mm OD, 18 mm ID / v10 | Turned | 139 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "table",
+        "points": [
+          {
+            "amplitude": 700.0,
+            "cycles": 7444.994084662358
+          },
+          {
+            "amplitude": 550.0,
+            "cycles": 63787.80549792594
+          },
+          {
+            "amplitude": 490.0,
+            "cycles": 742249.5602489024
+          }
+        ]
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        519.1338940966964,
+        217592.44145897616
+      ],
+      [
+        550.0,
+        63787.80549792594
+      ],
+      [
+        620.4836822995428,
+        21792.196644800435
+      ]
+    ],
+    "basis": "Alternative OEML bilinear median fit on same specimens",
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB008",
+    "tested_amplitude_MPa": [
+      490.0,
+      700.0
+    ]
+  },
+  "FAB016_table": {
+    "source": "https://doi.org/10.5281/zenodo.23603840",
+    "state": "42CrMo4 | +QT / T46157 | CTU | Unnotched hourglass hollow 8.1 mm OD, 7 mm ID / v07 | Turned | 130 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "table",
+        "points": [
+          {
+            "amplitude": 700.0,
+            "cycles": 11451.708041133897
+          },
+          {
+            "amplitude": 535.0,
+            "cycles": 117316.84004102225
+          },
+          {
+            "amplitude": 490.0,
+            "cycles": 612684.4619864093
+          }
+        ]
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        512.0058593414727,
+        268101.10970020166
+      ],
+      [
+        535.0,
+        117316.84004102225
+      ],
+      [
+        611.9640512317696,
+        36653.48824407024
+      ]
+    ],
+    "basis": "Alternative OEML bilinear median fit on same specimens",
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "FAB016",
+    "tested_amplitude_MPa": [
+      490.0,
+      700.0
+    ]
+  },
+  "51CrV4_ax150": {
+    "source": "https://www.mdpi.com/2075-4701/15/2/152",
+    "state": "51CrV4 | 850 °C 40 min, oil quenched, tempered 450 °C 90 min | polished smooth axial 150 Hz",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 2512.7194081937387,
+        "exponent": -0.0934
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        899.2173285521131,
+        30000
+      ],
+      [
+        648.0787666391263,
+        1000000.0
+      ],
+      [
+        522.6702639286193,
+        10000000.0
+      ]
+    ],
+    "basis": "Published axial fit, high scatter. R squared = 0.4361",
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "51CrV4_ax150"
+  },
+  "A37JC_RD": {
+    "source": "https://doi.org/10.3390/met13030621",
+    "state": "A37JC retired girder | RD | rotating bending only",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 683.5338274993803,
+        "exponent": -0.072684
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        222.67,
+        2515122.361623895
+      ],
+      [
+        279.69,
+        109216.72709314832
+      ]
+    ],
+    "basis": "Published mean rotating bending curve, comparison only",
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "A37JC_RD",
+    "tested_amplitude_MPa": [
+      222.67,
+      279.69
+    ]
+  },
+  "A37JC_TD": {
+    "source": "https://doi.org/10.3390/met13030621",
+    "state": "A37JC retired girder | TD | rotating bending only",
+    "stress_unit": "MPa",
+    "R": -1,
+    "fatigue": {
+      "curve": {
+        "type": "basquin",
+        "coefficient": 629.1210974059563,
+        "exponent": -0.066573
+      }
+    },
+    "checks_MPa_cycles": [
+      [
+        186.06,
+        44294986.22849902
+      ],
+      [
+        311.15,
+        19583.473172267408
+      ]
+    ],
+    "basis": "Published mean rotating bending curve, comparison only",
+    "license": "CC-BY-4.0",
+    "attribution": "docs/FATIGUE.md",
+    "series": "A37JC_TD",
+    "tested_amplitude_MPa": [
+      186.06,
+      311.15
+    ]
+  }
+}

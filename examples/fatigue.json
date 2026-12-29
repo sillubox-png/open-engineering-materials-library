@@ -1,0 +1,284 @@
+[
+  {
+    "command": "model.units",
+    "params": {
+      "system": "mm-t-s-N-MPa",
+      "temperature": "K"
+    }
+  },
+  {
+    "command": "mesh.block",
+    "params": {
+      "body": "Gauge",
+      "kind": "hex8",
+      "corners": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          20,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          20,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "divisions": [
+        2,
+        1,
+        1
+      ],
+      "faces": {
+        "6": "left",
+        "4": "right",
+        "3": "base",
+        "1": "back"
+      }
+    }
+  },
+  {
+    "command": "model.set.create",
+    "params": {
+      "name": "Domain",
+      "geometry": [
+        {
+          "body": "Gauge"
+        }
+      ]
+    }
+  },
+  {
+    "command": "model.material.create",
+    "params": {
+      "name": "Test",
+      "elastic": {
+        "type": "isotropic",
+        "young": 200000,
+        "poisson": 0.3
+      }
+    }
+  },
+  {
+    "command": "model.material.strength",
+    "params": {
+      "name": "Test",
+      "yield": 1000,
+      "ultimate": 1097
+    }
+  },
+  {
+    "command": "model.material.fatigue",
+    "params": {
+      "name": "Test",
+      "fatigue": {
+        "curve": {
+          "type": "basquin",
+          "coefficient": 1766.9739838350401,
+          "exponent": -0.08785266523213754
+        }
+      }
+    }
+  },
+  {
+    "command": "model.section.create",
+    "params": {
+      "name": "Bulk",
+      "set": "Domain",
+      "material": "Test",
+      "kind": {
+        "type": "solid"
+      }
+    }
+  },
+  {
+    "command": "model.set.create",
+    "params": {
+      "name": "left",
+      "geometry": [
+        {
+          "body": "Gauge",
+          "face": "left"
+        }
+      ]
+    }
+  },
+  {
+    "command": "model.boundary_condition.create",
+    "params": {
+      "name": "left",
+      "type": "displacement",
+      "target": {
+        "set": "left"
+      },
+      "values": [
+        0,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "command": "model.set.create",
+    "params": {
+      "name": "right",
+      "geometry": [
+        {
+          "body": "Gauge",
+          "face": "right"
+        }
+      ]
+    }
+  },
+  {
+    "command": "model.boundary_condition.create",
+    "params": {
+      "name": "right",
+      "type": "displacement",
+      "target": {
+        "set": "right"
+      },
+      "values": [
+        0.02,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "command": "model.set.create",
+    "params": {
+      "name": "base",
+      "geometry": [
+        {
+          "body": "Gauge",
+          "face": "base"
+        }
+      ]
+    }
+  },
+  {
+    "command": "model.boundary_condition.create",
+    "params": {
+      "name": "base",
+      "type": "displacement",
+      "target": {
+        "set": "base"
+      },
+      "values": [
+        null,
+        0,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "command": "model.set.create",
+    "params": {
+      "name": "back",
+      "geometry": [
+        {
+          "body": "Gauge",
+          "face": "back"
+        }
+      ]
+    }
+  },
+  {
+    "command": "model.boundary_condition.create",
+    "params": {
+      "name": "back",
+      "type": "displacement",
+      "target": {
+        "set": "back"
+      },
+      "values": [
+        null,
+        null,
+        0,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "command": "model.step.create",
+    "params": {
+      "name": "Pull",
+      "procedure": {
+        "type": "static"
+      },
+      "boundary_conditions": [
+        "left",
+        "right",
+        "base",
+        "back"
+      ],
+      "loads": []
+    }
+  },
+  {
+    "command": "solve.static",
+    "params": {
+      "step": "Pull"
+    }
+  },
+  {
+    "command": "model.fatigue.set",
+    "params": {
+      "step": "Pull",
+      "loading": {
+        "type": "stress_ratio",
+        "ratio": -1,
+        "scale": 2.5
+      },
+      "measure": "signed_von_mises",
+      "mean_stress": "none"
+    }
+  },
+  {
+    "command": "results.fatigue",
+    "params": {
+      "step": "Pull"
+    }
+  }
+]

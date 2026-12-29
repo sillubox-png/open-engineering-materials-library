@@ -17,6 +17,10 @@ A source-linked collection of material properties for CAD, simulation and engine
 
 The [printed polymer observations](data/experiments.json) compare tensile, compressive and flexural stiffness from [eight open studies](data/CREDITS.md). They stay separate from the cards. A spool and a printed tensile coupon describe different things.
 
+## Steel fatigue curves
+
+[12 S–N curves](data/fatigue.json) from nine 42CrMo4 +QT, 51CrV4 and A37JC test series are available separately. The [fatigue guide](docs/FATIGUE.md) includes source credits, a FieldCraft development adapter and a runnable example. Stable FieldCraft 0.11.0 users can continue using the original catalogs.
+
 ## Try it locally
 
 With Python 3.10+ and no third-party packages, run these commands from the repository root. On Windows, `py` can replace `python`.
@@ -40,7 +44,7 @@ The preview was tested with SolidCraft CLI 0.68.0 and FieldCraft CLI 0.11.0. The
 
 Use the preview for research, software integration and preliminary comparisons. Values are representative. Material and process specifications, test method, axes, condition and safety factors must be verified for the intended application. A blank field means unknown. No strength classification, regulatory approval, design allowable or fitness for safety-critical work is implied.
 
-Only density and eligible elastic properties are sent to the adapters. Strength and thermal fields remain available for review in the source bundles. The public preview is smaller than the development collection because redistribution terms vary. The [roadmap](docs/ROADMAP.md) documents the remaining work, including experiments whose results challenged our models.
+The default catalog adapters export density and eligible elastic properties. Strength and thermal fields remain available for review in the source bundles. The public preview is smaller than the development collection because redistribution terms vary. The [roadmap](docs/ROADMAP.md) documents the remaining work, including experiments whose results challenged our models.
 
 ## Reuse and collaboration
 
