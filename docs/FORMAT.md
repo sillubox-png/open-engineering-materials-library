@@ -1,0 +1,30 @@
+# Data contract and export conventions
+
+The material files follow [schema.json](../schema.json). Each contains a source ID, the terms for that source, a modification notice and a records array. The source URL in each record points to the underlying file or chapter. Keep the bundle metadata when splitting records. The engine converts density from kg/m³ to g/cm³ by dividing by 1,000 for SolidCraft and leaves it in kg/m³ for FieldCraft.
+
+| Field | Interpretation |
+|---|---|
+| id, name, group | Stable lookup key, display label and browsing group. Preserve IDs on corrections. A new condition needs a separate record. |
+| grade, condition | KittyCAD keys. Default indicates unspecified condition. |
+| density_kg_m3 | Representative density. Filament density applies before printing or sintering. |
+| young_GPa, poisson | Reported Young's modulus and dimensionless Poisson ratio. The adapter assumes isotropy only for eligible complete pairs. |
+| directional | EMD records flagged for directional or process-dependent behavior. These are excluded from isotropic export. |
+| yield_MPa, ultimate_MPa, compression_MPa | Nominal source strengths. See the upstream record for definitions and applicability. |
+| conductivity_W_mK, heat_J_kgK, expansion_micro_per_K | W/(m·K), J/(kg·K) and 10⁻⁶/K. Scalar representative values only. |
+| refs | Per-property reference keys in the EMD registry linked from [NOTICE](../NOTICE.md). |
+| polymer | Source filament label, which may include filled feedstock. |
+| specific_gravity, moisture_pct | Based on oven-dry mass and volume at 12% moisture. Estimated density equals 1,120 times specific gravity. |
+| bending_modulus_MPa, rupture_MPa | Clear-wood bending modulus and modulus of rupture. Neither represents structural grade strength. |
+| estimated_LRT | Derived engineering constants. See below. |
+
+KittyCAD values were converted from lb/in³ using 0.45359237 / 0.0254³ and from psi to MPa using 0.006894757293168. EMD density was multiplied by 1,000. Its tensile and yield strengths were converted from GPa to MPa. Source precision limits still apply. The schema describes this preview. A missing property is omitted rather than encoded as a zero.
+
+## Wood axes
+
+L runs along the grain, R points radially and T follows the growth ring. OEML estimates longitudinal modulus as 1.1 times bending modulus and uses species ratios for other directional and shear moduli. These are model inputs derived from averages. The two redwood entries share ratios. Check growth conditions and the actual grain direction before use.
+
+The first index of νij is the loading direction. The second is the transverse strain direction. The wood object contains EL, ER, ET, GLR, GRT, GTL in MPa with the suffix _MPa, plus nuLR, nuRT and nuTL. SolidCraft uses cyclic pairs LR, RT, TL. FieldCraft uses LR, LT, RT. The reciprocal νLT equals νTL × EL / ET. All exported elastic moduli are Pa. Tests check compliance stability and reciprocity.
+
+## Experimental observations
+
+[experiments.json](../data/experiments.json) is a separate array. The compound key is material, state, source and locator. Unit is MPa. Fields ending in _modulus describe method-specific measurements. The corresponding _sd fields describe reported standard deviations when available. Null means missing. Do not average across orientations, strain windows or fixtures. See the [study credits](../data/CREDITS.md) for shared measurements and sample conditions.

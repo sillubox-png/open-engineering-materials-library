@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OEML · Material explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#173946;background:#f0f5f4;font:16px/1.5 system-ui}header{background:#123845;color:#fff}main{max-width:1180px;margin:auto;padding:22px}h1{font-size:clamp(23px,3vw,34px);margin:7px 0}h2{font-size:21px;margin:6px 0 15px}p{margin:8px 0}small{font-size:13px}header small{color:#8adac4;letter-spacing:2px}.filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}input,select{border:1px solid #b4caca;border-radius:6px;background:white;color:inherit;padding:12px;font:inherit;min-width:0}input{flex:1;min-width:180px}.split{display:grid;grid-template-columns: minmax(0,40%) minmax(0,60%);gap:18px}article,aside{background:white;border:1px solid #d5e0df;border-radius:10px;padding:17px;overflow-wrap:anywhere}button{border:none;background:white;color:inherit;width:100%;text-align:left;padding:10px 12px;font:inherit;cursor:pointer;border-bottom:1px solid #e6eeed}button:hover,button[aria-pressed=true]{background:#d6f1e8}button small{display:block;color:#426574}#list{max-height:61vh;overflow:auto;margin-top:8px}a{color:#07675f}dt{color:#4a6771}dd{font-variant-numeric:tabular-nums;margin:0;text-align:right;font-weight:600}dl{display:grid;grid-template-columns:1fr 1fr;gap:9px}#warning{border-left:4px solid #d09644;padding:10px;background:#fff7e8;font-size:14px}
+@media(max-width:750px){.split{display:block}#list{max-height:28vh}aside{margin-bottom:14px}main{padding:14px}}
+</style>
+<header><main><small>OEML &nbsp; / &nbsp; PUBLIC PREVIEW</small><h1>Open Engineering Materials Library</h1>Explore material conditions, elastic models and original sources.</main></header>
+<main><div class="filters"><input id="q" type="search" aria-label="Search names" placeholder="Search a species, grade or product">
+<select id="group" aria-label="Material group"><option value="">All groups</option></select>
+<select id="model" aria-label="Export capability"><option value="">All export capabilities</option><option value="isotropic">Isotropic</option><option value="orthotropic">Estimated orthotropic</option><option value="density">Density only</option></select></div>
+<div class="split"><aside><strong id="count" aria-live="polite"></strong><div id="list"></div></aside>
+<article id="details"><small id="kind"></small><h2 id="name"></h2><p id="warning"></p><dl id="values"></dl><p id="identity"></p><a id="src" rel="noreferrer">Source record ↗</a> · <a href="NOTICE.md">Credits and terms</a></article></div>
+<p><small>For research and integration testing. Verify the condition, units and source before engineering use. Export capabilities refer to this adapter.</small></p></main>
+<script>
+const rows=/*ROWS*/;
+const el=id=>document.getElementById(id);
+for(const v of [...new Set(rows.map(r=>r.group))].sort())el('group').add(new Option(v,v));
+function show(r,button){
+ document.querySelectorAll('button[aria-pressed=true]').forEach(x=>x.setAttribute('aria-pressed',false));
+ button.setAttribute('aria-pressed',true);
+ el('name').textContent=r.name;
+ el('kind').textContent=r.group+' · '+r.model+' export';
+ el('identity').textContent=r.id+' · '+r.license;
+ el('src').href=r.source;
+ el('warning').textContent=({fpl:'Clear wood at 12% moisture. Density and any directional constants are estimates. No structural grade assigned.',fdm:'Filament density only. Infill, voids and post-processing change printed parts.',kc:'Converted from US customary units. Default means unspecified condition.',emd:'Representative values. Follow the source for ranges and the original references.'})[r.source_id];
+ el('values').replaceChildren();
+ for(const [k,v] of Object.entries({...r,...r.estimated_LRT})){
+  if(['id','name','source','group','refs','estimated_LRT','source_id','license','model'].includes(k))continue;
+  const label=document.createElement('dt'),value=document.createElement('dd');
+  label.textContent=k.replaceAll('_',' ');value.textContent=v;
+  el('values').append(label,value)
+ }
+}
+function filter(){
+ const q=el('q').value.trim().toLowerCase(),group=el('group').value,model=el('model').value;
+ const subset=rows.filter(r=>(!group||r.group===group)&&(!model||r.model===model)&&[r.name,r.id,r.polymer,r.grade].join(' ').toLowerCase().includes(q));
+ el('list').replaceChildren();el('list').scrollTop=0;el('count').textContent=subset.length+' of '+rows.length+' entries';el('details').hidden=!subset.length;
+ for(const r of subset){
+  const button=document.createElement('button'),small=document.createElement('small');
+  button.textContent=r.name;small.textContent=r.group+' · '+r.density_kg_m3+' kg/m³';
+  button.append(small);button.onclick=()=>show(r,button);el('list').append(button)
+ }
+ if(subset.length)show(subset[0],el('list').firstChild)
+}
+for(const id of ['q','group','model'])el(id).oninput=filter;
+filter()
+</script></html>

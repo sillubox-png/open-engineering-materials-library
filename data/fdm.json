@@ -1,0 +1,1583 @@
+{
+  "source_id": "fdm",
+  "license": "CC0-1.0",
+  "notice": "OEML adaptation. Selected, renamed and converted fields. See NOTICE.md for attribution and limits.",
+  "records": [
+    {
+      "id": "fdm-0ab2193f37a4",
+      "name": "3D-Fuel Pro PLA (NatureWorks 3D870 Ingeo PLA) [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/3D-Fuel_PLA_PRO_Black.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-8041b704addb",
+      "name": "3D-Fuel SnapSupport (NatureWorks 3D450) [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/3D-Fuel_PLA_SnapSupport.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-6d5ec3973ca7",
+      "name": "BASF Ultrafuse 316L [FDM 4 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/basf_ultrafuse_316l_175.xml.fdm_material",
+      "density_kg_m3": 4000.0,
+      "polymer": "Ultrafuse 316L"
+    },
+    {
+      "id": "fdm-d4d69d3421d7",
+      "name": "Best Filament BF ABS SkyBlue [FDM 1.1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/bestfilament_abs_skyblue.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-ff6775f00cb6",
+      "name": "Best Filament BF PETG Orange [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/bestfilament_petg_orange.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-cb68622dae4f",
+      "name": "Best Filament BF PLA Green [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/bestfilament_pla_green.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-97bfc8c6183e",
+      "name": "Chromatik PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/chromatik_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-6cb086059d72",
+      "name": "DSM Arnitel2045 [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/dsm_arnitel2045_175.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "TPC"
+    },
+    {
+      "id": "fdm-e9b63825e596",
+      "name": "DSM Novamid1070 [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/dsm_novamid1070_175.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PA copolymer"
+    },
+    {
+      "id": "fdm-009154022345",
+      "name": "Eryone PETG [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eryone_petg.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-6cd110379b42",
+      "name": "Eryone PLA Glow [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eryone_pla_glow.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-9566c4ea73b3",
+      "name": "Eryone PLA Matte [FDM 1.45 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eryone_pla_matte.xml.fdm_material",
+      "density_kg_m3": 1450.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-3ae5e45b44f9",
+      "name": "Eryone PLA Wood [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eryone_pla_wood.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-e05ccbaae44b",
+      "name": "Eryone PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eryone_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-8413c4c48fbd",
+      "name": "Eryone TPU DD [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eryone_tpu.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-94576d988262",
+      "name": "Extrudr Antracite GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_Anthracite_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-76e2320bd9f1",
+      "name": "Extrudr Black GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_Black_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-d15f0cececec",
+      "name": "Extrudr Blue GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_Blue_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-355e23174139",
+      "name": "Extrudr Nature GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_Nature_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-87934cd3bbb0",
+      "name": "Extrudr Red GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_Red_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-d30eb00b315d",
+      "name": "Extrudr Silver GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_Silver_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-61cf0fb800bc",
+      "name": "Extrudr White GreenTEC Pro [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Extrudr_GreenTECPro_White_175.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GreenTEC Pro"
+    },
+    {
+      "id": "fdm-ff52e2e3590f",
+      "name": "FABtotum ABS [FDM 1.1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fabtotum_abs.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-c96add79a2bf",
+      "name": "FABtotum Nylon [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fabtotum_nylon.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-43a59eadf523",
+      "name": "FABtotum PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fabtotum_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-ff2091833bb3",
+      "name": "FABtotum TPU [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fabtotum_tpu.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-69326b226dd5",
+      "name": "FDplast FD ABS Tomato [FDM 1.1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fdplast_abs_tomato.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-264c445aee04",
+      "name": "FDplast FD PETG Gray [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fdplast_petg_gray.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-63ea46289900",
+      "name": "FDplast FD PLA Olive [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fdplast_pla_olive.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-94c8ba623aaf",
+      "name": "Fiberlogy HD PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/fiberlogy_hd_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-772c9ce095f2",
+      "name": "Filo3D PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/filo3d_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-db66503f1727",
+      "name": "GOOFOO ABS+ [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_abs.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-0954ddbe6566",
+      "name": "GOOFOO ASA [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_asa.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ASA"
+    },
+    {
+      "id": "fdm-988cf57573a2",
+      "name": "GOOFOO Bronze [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_bronze_pla.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-8afe867075bc",
+      "name": "GOOFOO HIPS [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_hips.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "HIPS"
+    },
+    {
+      "id": "fdm-c58b60760a21",
+      "name": "GOOFOO PA [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_pa.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PA"
+    },
+    {
+      "id": "fdm-4e3724b05a16",
+      "name": "GOOFOO PA-CF [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_pa_cf.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PA"
+    },
+    {
+      "id": "fdm-12fa062ab414",
+      "name": "GOOFOO PC [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_pc.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PC"
+    },
+    {
+      "id": "fdm-f5ec542205e8",
+      "name": "GOOFOO PEEK [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_peek.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PEEK"
+    },
+    {
+      "id": "fdm-b59d49123c2f",
+      "name": "GOOFOO PETG [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_petg.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-ef17a8283adf",
+      "name": "GOOFOO PLA+ [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_pla.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-514546f73556",
+      "name": "GOOFOO PVA [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_pva.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PVA"
+    },
+    {
+      "id": "fdm-b3748edf58f9",
+      "name": "GOOFOO TPE-83A [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_tpe_83a.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "TPE"
+    },
+    {
+      "id": "fdm-b0b14a625aba",
+      "name": "GOOFOO TPU-87A [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_tpu_87a.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-4a828dae3538",
+      "name": "GOOFOO TUP-95A [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_tpu_95a.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-f83443356263",
+      "name": "GOOFOO WOOD [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_wood_pla.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-5c1b37f9e19c",
+      "name": "GOOFOO eMarble [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_emarble_pla.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-942c8de6ce2a",
+      "name": "GOOFOO eSilk [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/goofoo_esilk_pla.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-6d53da71d888",
+      "name": "Generic ABS [FDM 1.1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_abs.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-c2f9422efaa1",
+      "name": "Generic ASA [FDM 1.06 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_asa.xml.fdm_material",
+      "density_kg_m3": 1060.0,
+      "polymer": "ASA"
+    },
+    {
+      "id": "fdm-ab5bd6ee2671",
+      "name": "Generic ASA [FDM 1.07 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_asa_175.xml.fdm_material",
+      "density_kg_m3": 1070.0,
+      "polymer": "ASA"
+    },
+    {
+      "id": "fdm-78fc0a292142",
+      "name": "Generic BVOH [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_bvoh.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "BVOH"
+    },
+    {
+      "id": "fdm-3bc30bc4710d",
+      "name": "Generic Breakaway [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_bam.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "Breakaway"
+    },
+    {
+      "id": "fdm-d3db909804c6",
+      "name": "Generic CFF CPE [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_cffcpe.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "CFF CPE"
+    },
+    {
+      "id": "fdm-170c36e34ddd",
+      "name": "Generic CFF PA [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_cffpa.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "CFF PA"
+    },
+    {
+      "id": "fdm-4ad2bec86210",
+      "name": "Generic CPE [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_cpe.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "CPE"
+    },
+    {
+      "id": "fdm-d735664883f0",
+      "name": "Generic CPE+ [FDM 1.18 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_cpe_plus.xml.fdm_material",
+      "density_kg_m3": 1180.0,
+      "polymer": "CPE+"
+    },
+    {
+      "id": "fdm-ac10b711383d",
+      "name": "Generic GFF CPE [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_gffcpe.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GFF CPE"
+    },
+    {
+      "id": "fdm-dacf4fc0bb68",
+      "name": "Generic GFF PA [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_gffpa.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "GFF PA"
+    },
+    {
+      "id": "fdm-afc1634aba9b",
+      "name": "Generic HIPS [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_hips.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "HIPS"
+    },
+    {
+      "id": "fdm-28b8b766f8bd",
+      "name": "Generic Nylon CF Slide [FDM 1.04 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_nylon-cf-slide.xml.fdm_material",
+      "density_kg_m3": 1040.0,
+      "polymer": "Nylon CF Slide"
+    },
+    {
+      "id": "fdm-3671b908f5e7",
+      "name": "Generic Nylon [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_nylon.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-a64c2c56af31",
+      "name": "Generic PC [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_pc.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "PC"
+    },
+    {
+      "id": "fdm-c481f84377f8",
+      "name": "Generic PET CF [FDM 1.39 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_petcf.xml.fdm_material",
+      "density_kg_m3": 1390.0,
+      "polymer": "PET CF"
+    },
+    {
+      "id": "fdm-40589e367da9",
+      "name": "Generic PETG [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_petg.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-bfd5a5b9b43d",
+      "name": "Generic PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-4ba91d082de7",
+      "name": "Generic PP [FDM 0.89 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_pp.xml.fdm_material",
+      "density_kg_m3": 890.0,
+      "polymer": "PP"
+    },
+    {
+      "id": "fdm-dbe0e2d78aa8",
+      "name": "Generic PPS CF [FDM 1.51 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_cffpps.xml.fdm_material",
+      "density_kg_m3": 1510.0,
+      "polymer": "PPS CF"
+    },
+    {
+      "id": "fdm-71d203f5f5f3",
+      "name": "Generic PVA [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_pva.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "PVA"
+    },
+    {
+      "id": "fdm-882a1c41c228",
+      "name": "Generic TPU 95A [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_tpu.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "TPU 95A"
+    },
+    {
+      "id": "fdm-2bbcb480d17c",
+      "name": "Generic Tough PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/generic_tough_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Tough PLA"
+    },
+    {
+      "id": "fdm-c0a9a385d38a",
+      "name": "IMADE3D PETG [FDM 1.38 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/imade3d_petg_175.xml.fdm_material",
+      "density_kg_m3": 1380.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-5d9d6dc72000",
+      "name": "IMADE3D PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/imade3d_pla_175.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-fa06c47131b0",
+      "name": "Innofill Innoflex 60 [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/innofill_innoflex60_175.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "Innoflex 60"
+    },
+    {
+      "id": "fdm-033651425ad3",
+      "name": "Jabil TPE SEBS 1300 95A [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/jabil_tpe_sebs_1300_95a_175.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "TPE SEBS 1300 95A"
+    },
+    {
+      "id": "fdm-77e7cac9c226",
+      "name": "Layer One Standard Black [FDM 1.18 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/layer_one_black_pla.xml.fdm_material",
+      "density_kg_m3": 1180.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-3d40f8bbe2bd",
+      "name": "Layer One Standard Dark Gray [FDM 1.18 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/layer_one_dark_gray_pla.xml.fdm_material",
+      "density_kg_m3": 1180.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-470c65bb05bd",
+      "name": "Layer One Standard White [FDM 1.18 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/layer_one_white_pla.xml.fdm_material",
+      "density_kg_m3": 1180.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-0caad1fc2217",
+      "name": "Leapfrog ABS [FDM 1.04 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/leapfrog_abs_natural.xml.fdm_material",
+      "density_kg_m3": 1040.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-a49a0baf1009",
+      "name": "Leapfrog EPLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/leapfrog_epla_natural.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "EPLA"
+    },
+    {
+      "id": "fdm-cb8889ba941d",
+      "name": "Leapfrog PVA [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/leapfrog_pva_natural.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "PVA"
+    },
+    {
+      "id": "fdm-3f61ed0d71e5",
+      "name": "OctoFiber PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/octofiber_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-f75c22b270cd",
+      "name": "Polymaker PolyFlex [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/polyflex_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-58f14f0a8e09",
+      "name": "Polymaker PolyMax PC [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/polymaker_polymax_pc_175.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "PolyMax PC"
+    },
+    {
+      "id": "fdm-ccf03849f3d0",
+      "name": "Polymaker PolyMax [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/polymax_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-82622c75cd77",
+      "name": "Polymaker PolyPlus [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/polyplus_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-a11f9acae3bd",
+      "name": "Polymaker PolyWood [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/polywood_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-c9290d89d998",
+      "name": "REDD ABS [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_abs.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-8061989b3094",
+      "name": "REDD ASA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_asa.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "ASA"
+    },
+    {
+      "id": "fdm-e3a1b4225046",
+      "name": "REDD HIPS [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_hips.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "HIPS"
+    },
+    {
+      "id": "fdm-52ff76ab25bb",
+      "name": "REDD Nylon [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_nylon.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-0b88aa7ebea2",
+      "name": "REDD PETG [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_petg.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-538a08ad646f",
+      "name": "REDD PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-264bf11fbb0e",
+      "name": "REDD TPE [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/redd_tpe.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "TPE"
+    },
+    {
+      "id": "fdm-498feea63032",
+      "name": "Structur3d DAP 100% Silicone [FDM 1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/structur3d_dap100silicone.xml.fdm_material",
+      "density_kg_m3": 1000.0,
+      "polymer": "Silicone"
+    },
+    {
+      "id": "fdm-c051f95a7616",
+      "name": "TiZYX ABS TiZYX [FDM 1.10 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/tizyx_abs.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-c5dd519ea368",
+      "name": "TiZYX Bois TiZYX [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/tizyx_pla_bois.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA Bois"
+    },
+    {
+      "id": "fdm-630f754dd1f2",
+      "name": "TiZYX FLEX TiZYX [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/tizyx_flex.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "FLEX"
+    },
+    {
+      "id": "fdm-a32361c09e69",
+      "name": "TiZYX PETG TiZYX [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/tizyx_petg.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-2f619abf123f",
+      "name": "TiZYX PLA TiZYX [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/tizyx_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-ce125f10374c",
+      "name": "TiZYX PVA TiZYX [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/tizyx_pva.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PVA"
+    },
+    {
+      "id": "fdm-9ead0f547be7",
+      "name": "Ultimaker ABS [FDM 1.1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_abs_175.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-9f1553dce587",
+      "name": "Ultimaker ABS-CF [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_abscf_175.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "ABS-CF"
+    },
+    {
+      "id": "fdm-1f4a55504085",
+      "name": "Ultimaker ABS-R [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_absr_175.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "ABS-R"
+    },
+    {
+      "id": "fdm-466c869b3e7b",
+      "name": "Ultimaker ASA [FDM 1.07 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_asa_175.xml.fdm_material",
+      "density_kg_m3": 1070.0,
+      "polymer": "ASA"
+    },
+    {
+      "id": "fdm-a59d82b35eb4",
+      "name": "Ultimaker Breakaway [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_bam.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "Breakaway"
+    },
+    {
+      "id": "fdm-703bfbc9ee06",
+      "name": "Ultimaker CPE [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_cpe_black.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "CPE"
+    },
+    {
+      "id": "fdm-01cde0062318",
+      "name": "Ultimaker CPE+ [FDM 1.18 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_cpe_plus_black.xml.fdm_material",
+      "density_kg_m3": 1180.0,
+      "polymer": "CPE+"
+    },
+    {
+      "id": "fdm-4569a850f69b",
+      "name": "Ultimaker Metallic PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_metallic_pla_175.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Metallic PLA"
+    },
+    {
+      "id": "fdm-5b6d53588469",
+      "name": "Ultimaker Nylon CF Slide [FDM 1.04 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_nylon-cf-slide.xml.fdm_material",
+      "density_kg_m3": 1040.0,
+      "polymer": "Nylon CF Slide"
+    },
+    {
+      "id": "fdm-ee9fbbf05037",
+      "name": "Ultimaker Nylon Carbon Fiber [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_nylon-cf_175.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "Nylon Carbon Fiber"
+    },
+    {
+      "id": "fdm-edca55fd20cc",
+      "name": "Ultimaker Nylon [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_nylon_175.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-9f5db0c796c4",
+      "name": "Ultimaker Nylon12 Carbon Fiber [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_nylon12-cf_175.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "Nylon12 Carbon Fiber"
+    },
+    {
+      "id": "fdm-86402acd34bf",
+      "name": "Ultimaker PC [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_pc_black.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "PC"
+    },
+    {
+      "id": "fdm-94c4cdc2faec",
+      "name": "Ultimaker PC-ABS [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_pc-abs_175.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "PC-ABS"
+    },
+    {
+      "id": "fdm-23329ab67385",
+      "name": "Ultimaker PC-ABS-FR [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_pc-abs-fr_175.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "PC-ABS-FR"
+    },
+    {
+      "id": "fdm-8a2d8e3b5be2",
+      "name": "Ultimaker PET CF Black [FDM 1.33 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_petcf_black.xml.fdm_material",
+      "density_kg_m3": 1330.0,
+      "polymer": "PET CF"
+    },
+    {
+      "id": "fdm-e8d5a699cb87",
+      "name": "Ultimaker PET CF Blue [FDM 1.39 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_petcf_blue.xml.fdm_material",
+      "density_kg_m3": 1390.0,
+      "polymer": "PET CF"
+    },
+    {
+      "id": "fdm-e2c9dc5595fa",
+      "name": "Ultimaker PET CF Gray [FDM 1.45 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_petcf_gray.xml.fdm_material",
+      "density_kg_m3": 1450.0,
+      "polymer": "PET CF"
+    },
+    {
+      "id": "fdm-b300944dd8ee",
+      "name": "Ultimaker PETG [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_petg_175.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-8d8563297dc5",
+      "name": "Ultimaker PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_pla_175.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-ed4f2836f102",
+      "name": "Ultimaker PP [FDM 0.89 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_pp_transparent.xml.fdm_material",
+      "density_kg_m3": 890.0,
+      "polymer": "PP"
+    },
+    {
+      "id": "fdm-7ebe09968b0f",
+      "name": "Ultimaker PPS CF [FDM 1.51 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_ppscf_metallic-anthracite.xml.fdm_material",
+      "density_kg_m3": 1510.0,
+      "polymer": "PPS CF"
+    },
+    {
+      "id": "fdm-21549a802342",
+      "name": "Ultimaker PVA [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_pva.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "PVA"
+    },
+    {
+      "id": "fdm-dc2006ec6afe",
+      "name": "Ultimaker RapidRinse [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_rapidrinse_175.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "RapidRinse"
+    },
+    {
+      "id": "fdm-5206a1e2efad",
+      "name": "Ultimaker SR-30 [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_sr30_175.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "SR-30"
+    },
+    {
+      "id": "fdm-d0cc13932f23",
+      "name": "Ultimaker TPU 95A [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_tpu_black.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "TPU 95A"
+    },
+    {
+      "id": "fdm-8a8efa21c7a8",
+      "name": "Ultimaker Tough PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_tough_pla_black.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Tough PLA"
+    },
+    {
+      "id": "fdm-20854bad7858",
+      "name": "Ultimaker Tough [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ultimaker_tough_pla_175.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Tough PLA"
+    },
+    {
+      "id": "fdm-c56fe606f50e",
+      "name": "Velleman Vertex Delta ABS [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_ABS.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-b8a551d9000a",
+      "name": "Velleman Vertex Delta PET [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_PET.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PET"
+    },
+    {
+      "id": "fdm-ba42100db42a",
+      "name": "Velleman Vertex Delta PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_PLA.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-8a5a48184c71",
+      "name": "Velleman Vertex Delta TPU [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_TPU.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-8ecb5c652fa8",
+      "name": "Velleman Vertex PLA-Glitter [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_PLA_Glitter.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA-Glitter"
+    },
+    {
+      "id": "fdm-f2feff0bc281",
+      "name": "Velleman Vertex PLA-Mat [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_PLA_Mat.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA-Mat"
+    },
+    {
+      "id": "fdm-8af63a8e4cd5",
+      "name": "Velleman Vertex PLA-Satin [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_PLA_Satin.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA-Satin"
+    },
+    {
+      "id": "fdm-511b6c27756c",
+      "name": "Velleman Vertex PLA-Wood [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/Vertex_Delta_PLA_Wood.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA-Wood"
+    },
+    {
+      "id": "fdm-d0ffb6fc447d",
+      "name": "Verbatim Nature BVOH [FDM 1.14 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/verbatim_bvoh_175.xml.fdm_material",
+      "density_kg_m3": 1140.0,
+      "polymer": "BVOH"
+    },
+    {
+      "id": "fdm-6c1a8d3fd504",
+      "name": "Volumic ABS Ultra [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_abs_ultra.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-2cd9510051af",
+      "name": "Volumic ARMADILLO Ultra [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_arma_ultra.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-8bc7b550e2f6",
+      "name": "Volumic ASA Ultra [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_asa_ultra.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "ASA"
+    },
+    {
+      "id": "fdm-4e81ae820c7e",
+      "name": "Volumic BRONZE80 Ultra [FDM 3.5 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_br80_ultra.xml.fdm_material",
+      "density_kg_m3": 3500.0,
+      "polymer": "Metal"
+    },
+    {
+      "id": "fdm-b563853d0d3f",
+      "name": "Volumic BUMPER Ultra [FDM 1.3 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_bumper_ultra.xml.fdm_material",
+      "density_kg_m3": 1300.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-7adc1bb90761",
+      "name": "Volumic CUIVRE80 Ultra [FDM 3.4 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_cu80_ultra.xml.fdm_material",
+      "density_kg_m3": 3400.0,
+      "polymer": "Metal"
+    },
+    {
+      "id": "fdm-e45c0fca5dad",
+      "name": "Volumic FLEX93 Ultra [FDM 1.2 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_flex93_ultra.xml.fdm_material",
+      "density_kg_m3": 1200.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-83e8cf50873d",
+      "name": "Volumic MEDICAL Ultra [FDM 1.05 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_medical_ultra.xml.fdm_material",
+      "density_kg_m3": 1050.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-e2a00308eb86",
+      "name": "Volumic NYLON Ultra [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_nylon_ultra.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-cefacf05733a",
+      "name": "Volumic PEKK Carbone [FDM 1.32 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_pekk_carbone.xml.fdm_material",
+      "density_kg_m3": 1320.0,
+      "polymer": "PEKK"
+    },
+    {
+      "id": "fdm-73cf3c08587a",
+      "name": "Volumic PETG CARBONE Ultra [FDM 1.2 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_petgcarbone_ultra.xml.fdm_material",
+      "density_kg_m3": 1200.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-9c2e1ad9ccd7",
+      "name": "Volumic PETG Ultra [FDM 1.38 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_petg_ultra.xml.fdm_material",
+      "density_kg_m3": 1380.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-8cc2ffe92964",
+      "name": "Volumic PLA Ultra [FDM 1.25 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_pla_ultra.xml.fdm_material",
+      "density_kg_m3": 1250.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-71f09c062407",
+      "name": "Volumic POLYPRO Ultra [FDM 0.9 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_pp_ultra.xml.fdm_material",
+      "density_kg_m3": 900.0,
+      "polymer": "PP"
+    },
+    {
+      "id": "fdm-f654426f6ea2",
+      "name": "Volumic STRONG Ultra [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_strong_ultra.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-ec7c796db36e",
+      "name": "Volumic SUPPORT Ultra [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/volumic_support_ultra.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "PVA"
+    },
+    {
+      "id": "fdm-447ceedac306",
+      "name": "XYZprinting ABS [FDM 1.02 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_abs.xml.fdm_material",
+      "density_kg_m3": 1020.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-365f77902a09",
+      "name": "XYZprinting Anti-Bact PLA [FDM 1.25 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_antibact_pla.xml.fdm_material",
+      "density_kg_m3": 1250.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-5f38bb54410d",
+      "name": "XYZprinting Carbon Fiber [FDM 1.20 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_carbon_fiber.xml.fdm_material",
+      "density_kg_m3": 1200.0,
+      "polymer": "Carbon Fiber"
+    },
+    {
+      "id": "fdm-2c3431d5953a",
+      "name": "XYZprinting Color Inkjet PLA [FDM 1.25 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_colorinkjet_pla.xml.fdm_material",
+      "density_kg_m3": 1250.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-f1d2fbab128c",
+      "name": "XYZprinting Flexible [FDM 1.11 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_flexible.xml.fdm_material",
+      "density_kg_m3": 1110.0,
+      "polymer": "TPE"
+    },
+    {
+      "id": "fdm-3c23869c9b97",
+      "name": "XYZprinting Nylon [FDM 1.11 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_nylon.xml.fdm_material",
+      "density_kg_m3": 1110.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-a595fa84d35b",
+      "name": "XYZprinting PAHT CF15 [FDM 1.15 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_pahtcf15.xml.fdm_material",
+      "density_kg_m3": 1150.0,
+      "polymer": "PAHT"
+    },
+    {
+      "id": "fdm-ab0ab3959a43",
+      "name": "XYZprinting PC [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_pc.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "PC"
+    },
+    {
+      "id": "fdm-d5a23aef4df0",
+      "name": "XYZprinting PET CF15 [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_petcf15.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PET"
+    },
+    {
+      "id": "fdm-ae9751e37d80",
+      "name": "XYZprinting PETG [FDM 1.28 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_petg.xml.fdm_material",
+      "density_kg_m3": 1280.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-345eec0174c6",
+      "name": "XYZprinting PLA [FDM 1.25 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_pla.xml.fdm_material",
+      "density_kg_m3": 1250.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-fdd11bda5d2e",
+      "name": "XYZprinting PP GF30 [FDM 0.9 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_ppgf30.xml.fdm_material",
+      "density_kg_m3": 900.0,
+      "polymer": "PP"
+    },
+    {
+      "id": "fdm-d603011f70c4",
+      "name": "XYZprinting Premium Metallic PLA [FDM 2.71 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_metallic_pla.xml.fdm_material",
+      "density_kg_m3": 2710.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-d2c0a3b4405c",
+      "name": "XYZprinting TPU [FDM 1.25 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_tpu.xml.fdm_material",
+      "density_kg_m3": 1250.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-78e62a9684a6",
+      "name": "XYZprinting Tough PLA [FDM 1.25 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/xyzprinting_tough_pla.xml.fdm_material",
+      "density_kg_m3": 1250.0,
+      "polymer": "Tough PLA"
+    },
+    {
+      "id": "fdm-af65ea23abf6",
+      "name": "ZYYX proFlex [FDM 1.2 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/zyyx_pro_flex.xml.fdm_material",
+      "density_kg_m3": 1200.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-fcb41a61e820",
+      "name": "ZYYX proPLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/zyyx_pro_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-d85c9530e217",
+      "name": "eMotionTech ABS [FDM 1.03 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_abs.xml.fdm_material",
+      "density_kg_m3": 1030.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-9c80a46e5b22",
+      "name": "eMotionTech ABS-X [FDM 1.1 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_absx.xml.fdm_material",
+      "density_kg_m3": 1100.0,
+      "polymer": "ABS"
+    },
+    {
+      "id": "fdm-6da65f0353b1",
+      "name": "eMotionTech ASA-X [FDM 1.11 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_asax.xml.fdm_material",
+      "density_kg_m3": 1110.0,
+      "polymer": "ASA-X"
+    },
+    {
+      "id": "fdm-f4714ab418aa",
+      "name": "eMotionTech Acetate [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_acetate.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "Acetate"
+    },
+    {
+      "id": "fdm-a8d182653018",
+      "name": "eMotionTech BVOH [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_bvoh.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "Soluble"
+    },
+    {
+      "id": "fdm-de3bb1768b98",
+      "name": "eMotionTech COPA [FDM 1.12 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_copa.xml.fdm_material",
+      "density_kg_m3": 1120.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-cadaa217121c",
+      "name": "eMotionTech HIPS [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_hips.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "Soluble"
+    },
+    {
+      "id": "fdm-71117125966f",
+      "name": "eMotionTech Nylon 1030 - Deprecated [FDM 1.12 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_nylon_1030.xml.fdm_material",
+      "density_kg_m3": 1120.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-b1a6165d85a0",
+      "name": "eMotionTech Nylon 1030CF - Deprecated [FDM 1.12 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_nylon_1030cf.xml.fdm_material",
+      "density_kg_m3": 1120.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-365a4ae35826",
+      "name": "eMotionTech Nylon 1070 - Deprecated [FDM 1.12 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_nylon_1070.xml.fdm_material",
+      "density_kg_m3": 1120.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-6b09c454b881",
+      "name": "eMotionTech PA6CF [FDM 1.17 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pa6cf.xml.fdm_material",
+      "density_kg_m3": 1170.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-4bc1f18a7c28",
+      "name": "eMotionTech PA6GF [FDM 1.35 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pa6gf.xml.fdm_material",
+      "density_kg_m3": 1350.0,
+      "polymer": "Nylon"
+    },
+    {
+      "id": "fdm-c6b2286a7596",
+      "name": "eMotionTech PC [FDM 1.2 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pc.xml.fdm_material",
+      "density_kg_m3": 1200.0,
+      "polymer": "PC"
+    },
+    {
+      "id": "fdm-bfc2c4ddff53",
+      "name": "eMotionTech PEKK [FDM 1.29 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pekk.xml.fdm_material",
+      "density_kg_m3": 1290.0,
+      "polymer": "PEKK"
+    },
+    {
+      "id": "fdm-67444cf96f6c",
+      "name": "eMotionTech PETG [FDM 1.27 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_petg.xml.fdm_material",
+      "density_kg_m3": 1270.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-e5991d153212",
+      "name": "eMotionTech PLA HR 870 [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pla_hr_870.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-1984e7f57fcc",
+      "name": "eMotionTech PLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pla.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-061ddd1850dc",
+      "name": "eMotionTech PVA-M [FDM 1.22 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pva-m.xml.fdm_material",
+      "density_kg_m3": 1220.0,
+      "polymer": "Soluble"
+    },
+    {
+      "id": "fdm-a7a48e174691",
+      "name": "eMotionTech PVA-S [FDM 1.19 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_pva-s.xml.fdm_material",
+      "density_kg_m3": 1190.0,
+      "polymer": "Soluble"
+    },
+    {
+      "id": "fdm-ef5945ea1eb0",
+      "name": "eMotionTech TPU-98A [FDM 1.16 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/emotiontech_tpu98a.xml.fdm_material",
+      "density_kg_m3": 1160.0,
+      "polymer": "TPU"
+    },
+    {
+      "id": "fdm-bcae72a41a28",
+      "name": "eSUN PETG [FDM 1.23 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eSUN_PETG_Black.xml.fdm_material",
+      "density_kg_m3": 1230.0,
+      "polymer": "PETG"
+    },
+    {
+      "id": "fdm-9f48c7dc5bf4",
+      "name": "eSUN PLA+ Black [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eSUN_PLA_PRO_Black.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-1d64f49f9814",
+      "name": "eSUN PLA+ Grey [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eSUN_PLA_PRO_Grey.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-b77542b39916",
+      "name": "eSUN PLA+ Purple [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eSUN_PLA_PRO_Purple.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-9cc653c86302",
+      "name": "eSUN PLA+ White [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/eSUN_PLA_PRO_White.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "PLA"
+    },
+    {
+      "id": "fdm-6ed9a1c4c029",
+      "name": "ideagen3D ToughPLA [FDM 1.24 g/cm3]",
+      "group": "Filament",
+      "source": "https://github.com/Ultimaker/fdm_materials/blob/701b1a6c1e07ccc374dbad7e2c1db28c081b7646/ideagen3D_ToughPLA.xml.fdm_material",
+      "density_kg_m3": 1240.0,
+      "polymer": "Tough PLA"
+    }
+  ]
+}

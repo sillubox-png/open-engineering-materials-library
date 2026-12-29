@@ -1,0 +1,15 @@
+/build/
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.zip
+*.pdf
+*.xlsx
+*.fc
+*.fieldcraft
+*.sc
+*.bak
+*.log
+.DS_Store
+.Rhistory

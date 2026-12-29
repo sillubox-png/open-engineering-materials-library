@@ -1,0 +1,19 @@
+name: Check library
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 tools/build.py
+      - name: Check material schemas
+        shell: pwsh
+        run: |
+          foreach ($key in 'kc','fpl','fdm','emd') {
+            if (!(Test-Json -LiteralPath "data/$key.json" -SchemaFile schema.json)) { throw "Invalid $key" }
+          }
