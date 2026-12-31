@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse
 import json
+import math
 import shutil
 import subprocess
 
@@ -19,12 +20,33 @@ def read(name):
     return json.loads((ROOT / 'data' / (name + '.json')).read_text(encoding='utf8'))
 
 
+def validate_evidence(item):
+    keys = {k for k, v in item.items() if type(v) in (float, int)}
+    keys.update('estimated_LRT.' + k for k in item.get('estimated_LRT', {}))
+    if set(item['evidence']) != keys:
+        raise ValueError(f"Evidence mismatch for {item['id']}")
+    for key, evidence in item['evidence'].items():
+        if evidence['kind'] not in EVIDENCE_KINDS:
+            raise ValueError(f"Unsupported evidence for {item['id']} / {key}")
+        if evidence['kind'] in ('checked_reference', 'corroborated', 'range_selection') and not evidence.get('source'):
+            raise ValueError(f"Missing comparison link for {item['id']} / {key}")
+
+
+EVIDENCE_KINDS = frozenset(json.loads((ROOT / 'schema.json').read_text(encoding='utf8'))
+                           ['properties']['records']['items']['properties']['evidence']
+                           ['additionalProperties']['properties']['kind']['enum'])
+
+
 def records():
+    excluded = set(read('review')['withheld_ids'])
     for key, license_id in SOURCES.items():
         bundle = read(key)
         if (bundle['source_id'], bundle['license']) != (key, license_id):
             raise ValueError(f'Source identity mismatch for {key}')
         for item in bundle['records']:
+            validate_evidence(item)
+            if item['id'] in excluded:
+                raise ValueError(f"Withheld record {item['id']}")
             yield dict(item, source_id=key, license=license_id)
 
 
@@ -85,12 +107,32 @@ def write(name, obj):
                             + '\n', encoding='utf8')
 
 
+def equivalent(actual, expected):
+    """Allow serializer null defaults and floating-point round trips."""
+    if isinstance(expected, dict):
+        return (isinstance(actual, dict)
+                and all(v is None or k in expected for k, v in actual.items())
+                and all(k in actual and equivalent(actual[k], v) for k, v in expected.items()))
+    if isinstance(expected, list):
+        return (isinstance(actual, list) and len(actual) == len(expected)
+                and all(equivalent(a, b) for a, b in zip(actual, expected)))
+    if type(expected) in (float, int):
+        return type(actual) in (float, int) and math.isclose(actual, expected, rel_tol=1e-12)
+    return actual == expected
+
+
 def build(cli=None):
     OUT.mkdir(exist_ok=True)
     rows = list(records())
     steps = field(rows)
     write('fieldcraft.json', steps)
     write('mapping.json', {r['id'].replace('-', '_'): r['name'] for r in rows if elasticity(r)})
+    write('evidence.json', {
+        r['id']: dict(name=r['name'], source=r['source'], license=r['license'],
+                      fieldcraft=r['id'].replace('-', '_') if elasticity(r) else None,
+                      refs=r.get('refs', {}), evidence=r['evidence'])
+        for r in rows
+    })
     for key in SOURCES:
         selected = [r for r in rows if r['source_id'] == key]
         commands = [solid(r) for r in selected]
@@ -111,16 +153,19 @@ def build(cli=None):
                 params = expected[e['name']]
                 if abs(e['density_g_cm3'] - params['density_g_cm3']) > 1e-10:
                     raise ValueError(e['name'])
-                if len(e['physical_card']['properties']) != len(params['physical_card']['properties']):
-                    raise ValueError('Missing physical property')
+                if not equivalent(e['physical_card']['properties'], params['physical_card']['properties']):
+                    raise ValueError('Physical properties changed for ' + e['name'])
     template = (ROOT / 'tools' / 'browser.html').read_text(encoding='utf8')
     data = json.dumps([dict(r, model=(elasticity(r) or {}).get('symmetry','density'))
                        for r in rows], ensure_ascii=False).replace('<', r'\u003c')
-    (OUT / 'Browse.html').write_text(template.replace('/*ROWS*/', data),encoding='utf8')
+    changes = json.dumps(read('review')['changes'], ensure_ascii=False).replace('<', r'\u003c')
+    html = template.replace('/*ROWS*/', data).replace('/*CHANGES*/', changes)
+    (OUT / 'Browse.html').write_text(html, encoding='utf8')
     for name in ['NOTICE.md','LICENSE']:
         shutil.copyfile(ROOT / name, OUT / name)
     (OUT / 'data').mkdir(exist_ok=True)
     shutil.copyfile(ROOT / 'data/CREDITS.md', OUT / 'data/CREDITS.md')
+    shutil.copyfile(ROOT / 'data/review.json', OUT / 'data/review.json')
     shutil.copytree(ROOT / 'licenses', OUT / 'licenses', dirs_exist_ok=True)
     print(f'{len(rows)} catalog entries, {len(steps)-1} elastic definitions')
 

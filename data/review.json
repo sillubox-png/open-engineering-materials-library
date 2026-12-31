@@ -1,0 +1,716 @@
+{
+  "version": "0.1.2",
+  "withheld_ids": [
+    "emd-fabdee9b39dc",
+    "emd-5c8ce1967f49",
+    "emd-c1e40890ea59",
+    "fdm-6d5ec3973ca7",
+    "fdm-9f1553dce587",
+    "fdm-5b6d53588469"
+  ],
+  "changes": [
+    {
+      "id": "emd-19da9e18fc53",
+      "material": "A2 Tool Steel (Hardened) [EMD]",
+      "field": "yield_MPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Hardened tensile yield listed as N/A. No support for 1586 MPa.",
+      "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+    },
+    {
+      "id": "emd-19da9e18fc53",
+      "material": "A2 Tool Steel (Hardened) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "No compressive result in cited property table.",
+      "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "density_kg_m3",
+      "issue": "Rounding review",
+      "action": "corroborated",
+      "replacement": "density_kg_m3",
+      "reason": "General 4340 density only. No temper-specific measurement.",
+      "source": "https://www.azom.com/article.aspx?ArticleID=6772"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "young_GPa",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Generic listing gives 190 GPa vs 200. No 315 C temper match.",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-4340-SNCM439-G43400-Ni-Cr-Mo-Steel"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "yield_MPa",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "1620 above cited 470-1150 MPa general range. Find temper-specific evidence.",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-4340-SNCM439-G43400-Ni-Cr-Mo-Steel"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "ultimate_MPa",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "1760 above 690-1280 MPa general range. Find temper-specific evidence.",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-4340-SNCM439-G43400-Ni-Cr-Mo-Steel"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Generic property page lacks supporting compressive test",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-4340-SNCM439-G43400-Ni-Cr-Mo-Steel"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Expansion uses 600 C temper and conductivity is marked typical steel. OEML condition is 315 C.",
+      "source": "https://www.azom.com/article.aspx?ArticleID=6772"
+    },
+    {
+      "id": "emd-58eebadfecaf",
+      "material": "AISI 4340 Steel (Q&T, 315 °C) [EMD]",
+      "field": "conductivity_W_mK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Expansion uses 600 C temper and conductivity is marked typical steel. OEML condition is 315 C.",
+      "source": "https://www.azom.com/article.aspx?ArticleID=6772"
+    },
+    {
+      "id": "emd-b63d2d7863a4",
+      "material": "Alumina (Al₂O₃, 99.5%) [EMD]",
+      "field": "poisson",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "0.22 outside 0.25-0.26",
+      "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+    },
+    {
+      "id": "emd-b63d2d7863a4",
+      "material": "Alumina (Al₂O₃, 99.5%) [EMD]",
+      "field": "ultimate_MPa",
+      "issue": "Meaning",
+      "action": "removed",
+      "replacement": null,
+      "reason": "EMD notes say flexural. 262 fits tensile range and is below cited rupture range. Resolve definition.",
+      "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+    },
+    {
+      "id": "emd-8bb37b1b422e",
+      "material": "Aluminum 1100-O [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Cites 6061-T6 for another alloy",
+      "source": "https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm"
+    },
+    {
+      "id": "emd-af27e2822180",
+      "material": "Aluminum 5052-H32 [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unverified duplicate",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Compression equals yield without verified independent compression evidence.",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/aluminum-5052-h32.json"
+    },
+    {
+      "id": "emd-af27e2822180",
+      "material": "Aluminum 5052-H32 [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Cites 6061-T6 for another alloy",
+      "source": "https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm"
+    },
+    {
+      "id": "emd-5098eeb0041d",
+      "material": "Aluminum 6061-T6 [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unverified duplicate",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Compression equals yield without verified independent compression evidence.",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/aluminum-6061-t6.json"
+    },
+    {
+      "id": "emd-5122da124b88",
+      "material": "Aluminum 7075-T6 [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Cites 6061-T6 for another alloy",
+      "source": "https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm"
+    },
+    {
+      "id": "emd-4bf2b97bd44a",
+      "material": "Beryllium (Structural Grade S-65) [EMD]",
+      "field": "poisson",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "0.032 outside generic 0.06-0.075. Check S-65 separately.",
+      "source": "https://www.azom.com/properties.aspx?ArticleID=591"
+    },
+    {
+      "id": "emd-4bf2b97bd44a",
+      "material": "Beryllium (Structural Grade S-65) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unverified duplicate",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Compression equals yield without verified independent compression evidence.",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/beryllium-s65.json"
+    },
+    {
+      "id": "emd-4bf2b97bd44a",
+      "material": "Beryllium (Structural Grade S-65) [EMD]",
+      "field": "heat_J_kgK",
+      "issue": "Meaning",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Beryllium specific heat polynomial ends at 284 K. Do not silently interpret scalar as room-temperature NIST data.",
+      "source": "https://trc.nist.gov/cryogenics/materials/Beryllium/Beryllium_rev.htm"
+    },
+    {
+      "id": "emd-de8d2758251c",
+      "material": "Borosilicate Glass (Pyrex® / BOROFLOAT® 33) [EMD]",
+      "field": "ultimate_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "bending_strength_MPa",
+      "reason": "BOROFLOAT 33 bending test, DIN 52292 T1.",
+      "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+    },
+    {
+      "id": "emd-ab0d4f5ed74b",
+      "material": "Cast Acrylic (PMMA) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Estimate",
+      "action": "reclassified",
+      "replacement": "estimated_compression_MPa",
+      "reason": "EMD estimate without an independently verified compression test.",
+      "source": "https://www.makeitfrom.com/material-properties/Polymethylmethacrylate-PMMA-Acrylic"
+    },
+    {
+      "id": "emd-8e10a0cba5ec",
+      "material": "Copper C11000 (ETP, Annealed) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unverified duplicate",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Compression equals yield without verified independent compression evidence.",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/copper-c11000.json"
+    },
+    {
+      "id": "emd-8e10a0cba5ec",
+      "material": "Copper C11000 (ETP, Annealed) [EMD]",
+      "field": "heat_J_kgK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "OFHC copper reference for C11000 ETP",
+      "source": "https://trc.nist.gov/cryogenics/materials/OFHC%20Copper/OFHC_Copper_rev1.htm"
+    },
+    {
+      "id": "emd-8e10a0cba5ec",
+      "material": "Copper C11000 (ETP, Annealed) [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "OFHC copper reference for C11000 ETP",
+      "source": "https://trc.nist.gov/cryogenics/materials/OFHC%20Copper/OFHC_Copper_rev1.htm"
+    },
+    {
+      "id": "emd-8e10a0cba5ec",
+      "material": "Copper C11000 (ETP, Annealed) [EMD]",
+      "field": "conductivity_W_mK",
+      "issue": "Proxy",
+      "action": "corroborated",
+      "replacement": "conductivity_W_mK",
+      "reason": "Aurubis Cu-ETP PNA 211, soft condition only. Independent match to existing rounded value.",
+      "source": "https://www.aurubis.com/dam/jcr%3A46190e64-c82a-4f86-b990-a0870243bbe8/cu-etp-c11000-pna_211-sm0008_en.pdf#page=1"
+    },
+    {
+      "id": "emd-bd2348cd1902",
+      "material": "Corning ULE® 7972 Glass [EMD]",
+      "field": "ultimate_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "rupture_MPa",
+      "reason": "Rounded modulus of rupture, not uniaxial tensile strength.",
+      "source": "https://www.corning.com/media/worldwide/csm/documents/7f674d33bf65415991f66861245349d32.pdf#page=3"
+    },
+    {
+      "id": "emd-bd2348cd1902",
+      "material": "Corning ULE® 7972 Glass [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "nominal_expansion_micro_per_K",
+      "reason": "Mean over 5 to 35 °C, tolerance ±0.030 µm/(m·K) at 95% confidence. Do not model exact zero.",
+      "source": "https://www.corning.com/media/worldwide/csm/documents/7f674d33bf65415991f66861245349d32.pdf#page=3"
+    },
+    {
+      "id": "emd-d17fd5521398",
+      "material": "E-Glass / Epoxy (Woven, NEMA G-10) [EMD]",
+      "field": "young_GPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Page lists flexural modulus. No corroborating Young modulus or Poisson ratio found.",
+      "source": "https://www.makeitfrom.com/material-properties/NEMA-Grade-G-10-GEE-Glass-Epoxy-Laminate"
+    },
+    {
+      "id": "emd-d17fd5521398",
+      "material": "E-Glass / Epoxy (Woven, NEMA G-10) [EMD]",
+      "field": "poisson",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Page lists flexural modulus. No corroborating Young modulus or Poisson ratio found.",
+      "source": "https://www.makeitfrom.com/material-properties/NEMA-Grade-G-10-GEE-Glass-Epoxy-Laminate"
+    },
+    {
+      "id": "emd-fabdee9b39dc",
+      "material": "Maraging Steel 300 (DMLS, Aged) [EMD]",
+      "field": "density_kg_m3",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Annealed 18Ni reference for aged printed maraging steel",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/maraging-300-dmls-aged.json"
+    },
+    {
+      "id": "emd-fabdee9b39dc",
+      "material": "Maraging Steel 300 (DMLS, Aged) [EMD]",
+      "field": "poisson",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Annealed 18Ni reference for aged printed maraging steel",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/maraging-300-dmls-aged.json"
+    },
+    {
+      "id": "emd-fabdee9b39dc",
+      "material": "Maraging Steel 300 (DMLS, Aged) [EMD]",
+      "field": "yield_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "orientation_mean_yield_MPa",
+      "reason": "EOS M 300-4, 50 µm, heat treated. Unweighted mean of vertical and horizontal results, not an allowable.",
+      "source": "https://www.eos.info/05-datasheet-images/Assets_MDS_Metal/EOS_MargingSteel_MS1/Material_DataSheet_EOS_MaragingSteel_MS1_en.pdf#page=16"
+    },
+    {
+      "id": "emd-fabdee9b39dc",
+      "material": "Maraging Steel 300 (DMLS, Aged) [EMD]",
+      "field": "ultimate_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "orientation_mean_ultimate_MPa",
+      "reason": "EOS M 300-4, 50 µm, heat treated. Unweighted mean of vertical and horizontal results, not an allowable.",
+      "source": "https://www.eos.info/05-datasheet-images/Assets_MDS_Metal/EOS_MargingSteel_MS1/Material_DataSheet_EOS_MaragingSteel_MS1_en.pdf#page=16"
+    },
+    {
+      "id": "emd-fabdee9b39dc",
+      "material": "Maraging Steel 300 (DMLS, Aged) [EMD]",
+      "field": "conductivity_W_mK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Annealed 18Ni reference for aged printed maraging steel",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/maraging-300-dmls-aged.json"
+    },
+    {
+      "id": "emd-2ccaea2742a4",
+      "material": "Mild Steel (ASTM A36) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "No supporting compression test in cited table",
+      "source": "https://www.azom.com/article.aspx?ArticleID=6117"
+    },
+    {
+      "id": "emd-fb9bf42a306d",
+      "material": "Silicon Carbide (Sintered) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "2700 below 3047.4-3359.9 MPa",
+      "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+    },
+    {
+      "id": "emd-fb9bf42a306d",
+      "material": "Silicon Carbide (Sintered) [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "4.0 above 2.7-2.8 micro/K",
+      "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+    },
+    {
+      "id": "emd-eb7ec8fd0789",
+      "material": "Spring Steel SAE 5160 (Q&T, 47 HRC) [EMD]",
+      "field": "yield_MPa",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "1380 above general 280-1010 MPa range. Need 47 HRC source.",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-5160-G51600-Chromium-Steel"
+    },
+    {
+      "id": "emd-eb7ec8fd0789",
+      "material": "Spring Steel SAE 5160 (Q&T, 47 HRC) [EMD]",
+      "field": "ultimate_MPa",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "1570 above general 660-1150 MPa range. Need 47 HRC source.",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-5160-G51600-Chromium-Steel"
+    },
+    {
+      "id": "emd-eb7ec8fd0789",
+      "material": "Spring Steel SAE 5160 (Q&T, 47 HRC) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "No supporting compression result identified",
+      "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-5160-G51600-Chromium-Steel"
+    },
+    {
+      "id": "emd-eb7ec8fd0789",
+      "material": "Spring Steel SAE 5160 (Q&T, 47 HRC) [EMD]",
+      "field": "conductivity_W_mK",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "44.5 vs 46.6 W/(m K) on cited page",
+      "source": "https://www.azom.com/article.aspx?ArticleID=6743"
+    },
+    {
+      "id": "emd-e9dc85d3d5b2",
+      "material": "Stainless Steel 303 (Annealed) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unverified duplicate",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Compression equals yield without verified independent compression evidence.",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/stainless-303.json"
+    },
+    {
+      "id": "emd-9a7e00149de0",
+      "material": "Stainless Steel 304 (Annealed) [EMD]",
+      "field": "compression_MPa",
+      "issue": "Unsupported",
+      "action": "removed",
+      "replacement": null,
+      "reason": "No supporting compression result identified",
+      "source": "https://www.azom.com/article.aspx?ArticleID=965"
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "material": "Stainless Steel 316L (DMLS) [EMD]",
+      "field": "density_kg_m3",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "General 316 or annealed bar source applied to printed 316L",
+      "source": "https://www.matweb.com/search/datasheet.aspx?MatGUID=dfced4f11d63459e8ef8733d1c7c1ad2"
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "material": "Stainless Steel 316L (DMLS) [EMD]",
+      "field": "young_GPa",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "General 316 or annealed bar source applied to printed 316L",
+      "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "material": "Stainless Steel 316L (DMLS) [EMD]",
+      "field": "poisson",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "General 316 or annealed bar source applied to printed 316L",
+      "source": "https://www.spacematdb.com/spacemat/datasearch.php?name=AISI%20316"
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "material": "Stainless Steel 316L (DMLS) [EMD]",
+      "field": "heat_J_kgK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "General 316 or annealed bar source applied to printed 316L",
+      "source": "https://www.matweb.com/search/datasheet.aspx?MatGUID=dfced4f11d63459e8ef8733d1c7c1ad2"
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "material": "Stainless Steel 316L (DMLS) [EMD]",
+      "field": "expansion_micro_per_K",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "General 316 or annealed bar source applied to printed 316L",
+      "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "material": "Stainless Steel 316L (DMLS) [EMD]",
+      "field": "conductivity_W_mK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "General 316 or annealed bar source applied to printed 316L",
+      "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "material": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "field": "density_kg_m3",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "minimum_average_density_kg_m3",
+      "reason": "EOS M 290, 40 µm. Lower bound on average density across ten specimens.",
+      "source": "https://www.eos.info/var/assets/03_system-related-assets/material-related-contents/metal-materials-and-examples/metal-material-datasheet/titan/ti64/material_datasheet_eos_titanium_ti64_grade5_en_web.pdf#page=6"
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "material": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "field": "young_GPa",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Generic Ti64 reference applied to printed titanium",
+      "source": "https://asm.matweb.com/search/SpecificMaterial.asp?bassnum=mtp641"
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "material": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "field": "poisson",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Generic Ti64 reference applied to printed titanium",
+      "source": "https://asm.matweb.com/search/SpecificMaterial.asp?bassnum=mtp641"
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "material": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "field": "yield_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "orientation_mean_yield_MPa",
+      "reason": "EOS M 290, 40 µm, heat treated. Unequal sample counts. Unweighted mean of vertical and horizontal results, not an allowable.",
+      "source": "https://www.eos.info/var/assets/03_system-related-assets/material-related-contents/metal-materials-and-examples/metal-material-datasheet/titan/ti64/material_datasheet_eos_titanium_ti64_grade5_en_web.pdf#page=7"
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "material": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "field": "heat_J_kgK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Generic Ti64 reference applied to printed titanium",
+      "source": "https://asm.matweb.com/search/SpecificMaterial.asp?bassnum=mtp641"
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "material": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "field": "conductivity_W_mK",
+      "issue": "Proxy",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Generic Ti64 reference applied to printed titanium",
+      "source": "https://trc.nist.gov/cryogenics/materials/Ti6Al4V/Ti6Al4V_rev.htm"
+    },
+    {
+      "id": "emd-2ead0a15aafb",
+      "material": "Vespel SP-1 Polyimide [EMD]",
+      "field": "compression_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "compression_stress_10pct_MPa",
+      "reason": "ISO shapes, ASTM D695 at 23 °C and 10% strain. Appendix B, Table 1. Rounded as in EMD.",
+      "source": "https://www.dupont.com/content/dam/dupont/amer/us/en/vespel/public/documents/en/DuPont%20Vespel%C2%AE%20S%20Line%20Design%20Handbook.pdf#page=45"
+    },
+    {
+      "id": "emd-83ff596396df",
+      "material": "Vespel SP-3 Polyimide [EMD]",
+      "field": "compression_MPa",
+      "issue": "Meaning",
+      "action": "reclassified",
+      "replacement": "compression_stress_10pct_MPa",
+      "reason": "ISO shapes, ASTM D695 at 23 °C and 10% strain. Appendix B, Table 1. Rounded as in EMD.",
+      "source": "https://www.dupont.com/content/dam/dupont/amer/us/en/vespel/public/documents/en/DuPont%20Vespel%C2%AE%20S%20Line%20Design%20Handbook.pdf#page=45"
+    },
+    {
+      "id": "fdm-6d5ec3973ca7",
+      "material": "BASF Ultrafuse 316L",
+      "field": "density_kg_m3",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Profile differs from supplier document. Resolve grade, revision and feedstock basis before export.",
+      "source": "https://move.forward-am.com/hubfs/AES%20Documentation/Metal%20Filaments/316L/MSDS/ULTRAFUSE%C2%AE316L_11123987_SDS_GEN_00_EN_5-0_NL07.pdf#page=6"
+    },
+    {
+      "id": "fdm-9f1553dce587",
+      "material": "Ultimaker ABS-CF",
+      "field": "density_kg_m3",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Profile differs from supplier document. Resolve grade, revision and feedstock basis before export.",
+      "source": "https://um-support-files.ultimaker.com/materials/1.75mm/tds/Method-ABS-CF/UltiMaker-Method-ABS-CF-TDS-v1.00.pdf#page=3"
+    },
+    {
+      "id": "fdm-5b6d53588469",
+      "material": "Ultimaker Nylon CF Slide",
+      "field": "density_kg_m3",
+      "issue": "Conflict",
+      "action": "removed",
+      "replacement": null,
+      "reason": "Profile differs from supplier document. Resolve grade, revision and feedstock basis before export.",
+      "source": "https://ultimaker.com/wp-content/uploads/2025/03/Nylon_CF_Slide-TDS-English-v1.00.pdf#page=1"
+    }
+  ],
+  "reference_only": [
+    {
+      "id": "emd-fabdee9b39dc",
+      "name": "Maraging Steel 300 (DMLS, Aged) [EMD]",
+      "group": "Engineering metals",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/maraging-300-dmls-aged.json",
+      "young_GPa": 190,
+      "expansion_micro_per_K": 10.6,
+      "directional": true,
+      "refs": {
+        "young_GPa": "eos-maragingsteel-ms1-official-mds",
+        "expansion_micro_per_K": "eos-maragingsteel-ms1-official-mds",
+        "orientation_mean_yield_MPa": "eos-maragingsteel-ms1-dmls",
+        "orientation_mean_ultimate_MPa": "eos-maragingsteel-ms1-dmls"
+      },
+      "orientation_mean_yield_MPa": 2015.0,
+      "orientation_mean_ultimate_MPa": 2115.0,
+      "evidence": {
+        "young_GPa": {
+          "kind": "checked_reference",
+          "note": "EOS elasticity and first thermal expansion interval",
+          "source": "https://www.eos.info/05-datasheet-images/Assets_MDS_Metal/EOS_MargingSteel_MS1/Material_DataSheet_EOS_MaragingSteel_MS1_en.pdf"
+        },
+        "orientation_mean_yield_MPa": {
+          "kind": "derived",
+          "note": "EOS M 300-4, 50 µm, heat treated. Unweighted mean of vertical and horizontal results, not an allowable.",
+          "source": "https://www.eos.info/05-datasheet-images/Assets_MDS_Metal/EOS_MargingSteel_MS1/Material_DataSheet_EOS_MaragingSteel_MS1_en.pdf#page=16"
+        },
+        "orientation_mean_ultimate_MPa": {
+          "kind": "derived",
+          "note": "EOS M 300-4, 50 µm, heat treated. Unweighted mean of vertical and horizontal results, not an allowable.",
+          "source": "https://www.eos.info/05-datasheet-images/Assets_MDS_Metal/EOS_MargingSteel_MS1/Material_DataSheet_EOS_MaragingSteel_MS1_en.pdf#page=16"
+        },
+        "expansion_micro_per_K": {
+          "kind": "corroborated",
+          "note": "25-100 °C interval.",
+          "source": "https://www.eos.info/05-datasheet-images/Assets_MDS_Metal/EOS_MargingSteel_MS1/Material_DataSheet_EOS_MaragingSteel_MS1_en.pdf#page=4"
+        }
+      }
+    },
+    {
+      "id": "emd-5c8ce1967f49",
+      "name": "Stainless Steel 316L (DMLS) [EMD]",
+      "group": "Engineering metals",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/stainless-316l-dmls.json",
+      "yield_MPa": 172.0,
+      "ultimate_MPa": 483.0,
+      "directional": true,
+      "refs": {
+        "yield_MPa": "protolabs-316l-dmls",
+        "ultimate_MPa": "protolabs-316l-dmls"
+      },
+      "evidence": {
+        "yield_MPa": {
+          "kind": "unverified",
+          "note": "Secondary listing without a resolved original test report. Do not apply to a build."
+        },
+        "ultimate_MPa": {
+          "kind": "unverified",
+          "note": "Secondary listing without a resolved original test report. Do not apply to a build."
+        }
+      }
+    },
+    {
+      "id": "emd-c1e40890ea59",
+      "name": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
+      "group": "Engineering metals",
+      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/titanium-ti64-dmls-heat-treated.json",
+      "ultimate_MPa": 1080.0,
+      "expansion_micro_per_K": 9.0,
+      "directional": true,
+      "refs": {
+        "ultimate_MPa": "eos-titanium-ti64-grade5-official-mds",
+        "expansion_micro_per_K": "eos-titanium-ti64-grade5-official-mds",
+        "minimum_average_density_kg_m3": "eos-titanium-ti64-grade5-official-mds",
+        "orientation_mean_yield_MPa": "eos-titanium-ti64-grade5-official-mds"
+      },
+      "minimum_average_density_kg_m3": 4400.0,
+      "orientation_mean_yield_MPa": 990.0,
+      "evidence": {
+        "minimum_average_density_kg_m3": {
+          "kind": "lower_bound",
+          "note": "EOS M 290, 40 µm. Lower bound on average density across ten specimens.",
+          "source": "https://www.eos.info/var/assets/03_system-related-assets/material-related-contents/metal-materials-and-examples/metal-material-datasheet/titan/ti64/material_datasheet_eos_titanium_ti64_grade5_en_web.pdf#page=6"
+        },
+        "orientation_mean_yield_MPa": {
+          "kind": "derived",
+          "note": "EOS M 290, 40 µm, heat treated. Unequal sample counts. Unweighted mean of vertical and horizontal results, not an allowable.",
+          "source": "https://www.eos.info/var/assets/03_system-related-assets/material-related-contents/metal-materials-and-examples/metal-material-datasheet/titan/ti64/material_datasheet_eos_titanium_ti64_grade5_en_web.pdf#page=7"
+        },
+        "ultimate_MPa": {
+          "kind": "corroborated",
+          "note": "EOS M 290, 40 micrometres, both directions 1080 MPa",
+          "source": "https://www.eos.info/var/assets/03_system-related-assets/material-related-contents/metal-materials-and-examples/metal-material-datasheet/titan/ti64/material_datasheet_eos_titanium_ti64_grade5_en_web.pdf"
+        },
+        "expansion_micro_per_K": {
+          "kind": "corroborated",
+          "note": "25-100 °C interval.",
+          "source": "https://www.eos.info/var/assets/03_system-related-assets/material-related-contents/metal-materials-and-examples/metal-material-datasheet/titan/ti64/material_datasheet_eos_titanium_ti64_grade5_en_web.pdf#page=8"
+        }
+      }
+    }
+  ]
+}

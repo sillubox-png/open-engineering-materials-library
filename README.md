@@ -1,21 +1,25 @@
 # Open Engineering Materials Library
 
-**OEML · Public preview 0.1**
+**OEML · Public preview 0.1.2**
 
 A source-linked collection of material properties for CAD, simulation and engineering software. Each entry describes a particular source and condition. Two sources describing the same alloy can legitimately disagree. OEML keeps them separate so that developers can inspect the difference.
 
-**471 density records · 169 elastic models · 45 additional experimental observations**
+**465 density records · 163 elastic models · 45 additional experimental observations**
 
 [Data format](docs/FORMAT.md) · [Research gaps and developer ideas](docs/ROADMAP.md) · [Attribution and licenses](NOTICE.md) · [Contributing](CONTRIBUTING.md) · [Release notes](docs/RELEASE.md)
 
 | Collection | Records | Elastic export | Scope |
 |---|---:|---:|---|
 | [Engineering metals](data/kc.json) | 100 | 100 | Alloys, grade and condition labels, selected strengths |
-| [Engineering materials](data/emd.json) | 63 | 45 | Metals, polymers, ceramics, glass, wood products and composites |
+| [Engineering materials](data/emd.json) | 60 | 39 | Metals, polymers, ceramics, glass, wood products and composites |
 | [Clear wood](data/fpl.json) | 111 | 24 | Species averages at 12% moisture, estimated L/R/T models |
-| [Filament](data/fdm.json) | 197 | 0 | Feedstock density for mass estimates |
+| [Filament](data/fdm.json) | 194 | 0 | Feedstock density for mass estimates |
 
 The [printed polymer observations](data/experiments.json) compare tensile, compressive and flexural stiffness from [eight open studies](data/CREDITS.md). They stay separate from the cards. A spool and a printed tensile coupon describe different things.
+
+## Changes in v0.1.2
+
+The [release notes](docs/RELEASE.md) explain the six withheld cards and three models downgraded to density only. Check the [change log](data/review.json) before migrating projects. Each material property now has an [evidence classification](docs/FORMAT.md#property-evidence). Open the offline browser or look up a material ID in `build/evidence.json` to see which values still need confirmation.
 
 ## Steel fatigue curves
 
@@ -35,10 +39,10 @@ Open `build/Browse.html` offline. Search for Sitka spruce, select the estimated 
 ### CAD and solver adapters
 
 - **SolidCraft.** With the CLI installed, run `python tools/build.py --solidcraft solidcraft-cli`. This creates four separate local catalog files in `build/` named `kc.json`, `emd.json`, `fpl.json` and `fdm.json`. SolidCraft generates the revisions. The command overwrites those generated files and leaves installed libraries alone.
-- **FieldCraft.** With its CLI on PATH, run `fieldcraft-cli run build/fieldcraft.json`. The batch defines 145 isotropic and 24 estimated orthotropic materials in SI units. It is an in-memory definition check. Use its commands at the start of a compatible SI model and consult `build/mapping.json` for names. It does not save a project or run a mechanical load case.
+- **FieldCraft.** With its CLI on PATH, run `fieldcraft-cli run build/fieldcraft.json`. The batch defines 139 isotropic and 24 estimated orthotropic materials in SI units. It is an in-memory definition check. Use its commands at the start of a compatible SI model and consult `build/mapping.json` for names. It does not save a project or run a mechanical load case.
 - **Other tools.** Read the four JSON bundles directly using [schema.json](schema.json). IDs are opaque and source-specific. The data also work without either CAD application.
 
-The preview was tested with SolidCraft CLI 0.68.0 and FieldCraft CLI 0.11.0. The CLI checks verify catalog creation and material definitions. They do not validate physical performance.
+The preview was tested with SolidCraft CLI 0.77.0 and FieldCraft CLI 0.11.0. The CLI checks verify catalog creation and material definitions. They do not validate physical performance.
 
 ## Engineering scope
 

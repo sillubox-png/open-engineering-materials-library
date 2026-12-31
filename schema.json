@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "OEML material bundle 0.1",
+  "title": "OEML material bundle 0.1.2",
   "type": "object",
   "required": [
     "source_id",
@@ -172,6 +172,57 @@
               "type": "string",
               "minLength": 1
             }
+          },
+          "bending_strength_MPa": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "compression_stress_10pct_MPa": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "estimated_compression_MPa": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "nominal_expansion_micro_per_K": {
+            "type": "number"
+          },
+          "evidence": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "kind"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "checked_reference",
+                    "published",
+                    "compilation",
+                    "profile",
+                    "unverified",
+                    "corroborated",
+                    "range_selection",
+                    "estimate",
+                    "derived",
+                    "nominal",
+                    "lower_bound"
+                  ]
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "^https://"
+                }
+              }
+            }
           }
         },
         "required": [
@@ -179,7 +230,8 @@
           "name",
           "group",
           "source",
-          "density_kg_m3"
+          "density_kg_m3",
+          "evidence"
         ]
       }
     }

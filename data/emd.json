@@ -11,9 +11,7 @@
       "density_kg_m3": 7860.0,
       "young_GPa": 203,
       "poisson": 0.3,
-      "yield_MPa": 1586.0,
       "ultimate_MPa": 2068.0,
-      "compression_MPa": 1586,
       "heat_J_kgK": 460,
       "expansion_micro_per_K": 10.7,
       "conductivity_W_mK": 38,
@@ -22,12 +20,46 @@
         "density_kg_m3": "azom-a2-tool-steel",
         "young_GPa": "onlinemetals-a2",
         "poisson": "onlinemetals-a2",
-        "yield_MPa": "onlinemetals-a2",
         "ultimate_MPa": "onlinemetals-a2",
-        "compression_MPa": "onlinemetals-a2",
         "conductivity_W_mK": "onlinemetals-a2",
         "expansion_micro_per_K": "azom-a2-tool-steel",
         "heat_J_kgK": "onlinemetals-a2"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6218"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "note": "Hardened column, conversion and rounding",
+          "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "note": "Hardened column, conversion and rounding",
+          "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+        },
+        "ultimate_MPa": {
+          "kind": "checked_reference",
+          "note": "Hardened column, conversion and rounding",
+          "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+        },
+        "heat_J_kgK": {
+          "kind": "checked_reference",
+          "note": "Hardened column, conversion and rounding",
+          "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+        },
+        "expansion_micro_per_K": {
+          "kind": "checked_reference",
+          "note": "Thermal expansion over 20-100 C",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6218"
+        },
+        "conductivity_W_mK": {
+          "kind": "checked_reference",
+          "note": "Hardened column, conversion and rounding",
+          "source": "https://www.onlinemetals.com/en/product-guide/alloy/a2"
+        }
       }
     },
     {
@@ -51,6 +83,31 @@
         "ultimate_MPa": "azom-abs",
         "compression_MPa": "azom-abs",
         "expansion_micro_per_K": "azom-abs"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=358"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=358"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -76,6 +133,39 @@
         "conductivity_W_mK": "theworldmaterial-1018",
         "expansion_micro_per_K": "theworldmaterial-1018",
         "heat_J_kgK": "theworldmaterial-1018"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6115"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "note": "E and Poisson ratio described as typical steel",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6115"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "note": "E and Poisson ratio described as typical steel",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6115"
+        },
+        "yield_MPa": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6115"
+        },
+        "ultimate_MPa": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6115"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -99,6 +189,29 @@
         "ultimate_MPa": "matweb-4130-normalized",
         "conductivity_W_mK": "matweb-4130-normalized",
         "heat_J_kgK": "matweb-4130-normalized"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -107,25 +220,28 @@
       "group": "Engineering metals",
       "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/steel-4340.json",
       "density_kg_m3": 7850.0,
-      "young_GPa": 200,
       "poisson": 0.29,
-      "yield_MPa": 1620.0,
-      "ultimate_MPa": 1760.0,
-      "compression_MPa": 1620,
       "heat_J_kgK": 470,
-      "expansion_micro_per_K": 12.3,
-      "conductivity_W_mK": 44.5,
       "directional": false,
       "refs": {
         "density_kg_m3": "makeitfrom-4340",
-        "young_GPa": "makeitfrom-4340",
         "poisson": "makeitfrom-4340",
-        "yield_MPa": "makeitfrom-4340",
-        "ultimate_MPa": "makeitfrom-4340",
-        "compression_MPa": "makeitfrom-4340",
-        "conductivity_W_mK": "azom-4340",
-        "expansion_micro_per_K": "azom-4340",
         "heat_J_kgK": "makeitfrom-4340"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "corroborated",
+          "note": "General 4340 density only. No temper-specific measurement.",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6772"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-4340-SNCM439-G43400-Ni-Cr-Mo-Steel"
+        },
+        "heat_J_kgK": {
+          "kind": "checked_reference",
+          "source": "https://www.makeitfrom.com/material-properties/SAE-AISI-4340-SNCM439-G43400-Ni-Cr-Mo-Steel"
+        }
       }
     },
     {
@@ -153,6 +269,35 @@
         "conductivity_W_mK": "makeitfrom-pom",
         "expansion_micro_per_K": "makeitfrom-pom",
         "heat_J_kgK": "makeitfrom-pom"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -162,8 +307,6 @@
       "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/ceramics/alumina-al2o3.json",
       "density_kg_m3": 3890.0,
       "young_GPa": 375,
-      "poisson": 0.22,
-      "ultimate_MPa": 262.0,
       "compression_MPa": 2350,
       "expansion_micro_per_K": 8.1,
       "conductivity_W_mK": 30.0,
@@ -171,11 +314,36 @@
       "refs": {
         "density_kg_m3": "azom-alumina",
         "young_GPa": "azom-alumina",
-        "poisson": "azom-alumina",
-        "ultimate_MPa": "azom-alumina",
         "compression_MPa": "azom-alumina",
         "conductivity_W_mK": "azom-alumina",
         "expansion_micro_per_K": "azom-alumina"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges, no single matched test",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+        },
+        "young_GPa": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges, no single matched test",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+        },
+        "compression_MPa": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges, no single matched test",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+        },
+        "expansion_micro_per_K": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges, no single matched test",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+        },
+        "conductivity_W_mK": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges, no single matched test",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=105"
+        }
       }
     },
     {
@@ -189,7 +357,6 @@
       "yield_MPa": 35.0,
       "ultimate_MPa": 90.0,
       "heat_J_kgK": 904,
-      "expansion_micro_per_K": 23.6,
       "conductivity_W_mK": 222,
       "directional": false,
       "refs": {
@@ -199,8 +366,34 @@
         "yield_MPa": "asm-metals-handbook-desk-1984",
         "ultimate_MPa": "asm-metals-handbook-desk-1984",
         "conductivity_W_mK": "matweb-aluminum-1100",
-        "expansion_micro_per_K": "nist-cryo-al",
         "heat_J_kgK": "matweb-aluminum-1100"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6588"
+        },
+        "young_GPa": {
+          "kind": "range_selection",
+          "note": "Range lower bound",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6588"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6588"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -226,6 +419,32 @@
         "conductivity_W_mK": "matweb-aluminum-2024-t3",
         "expansion_micro_per_K": "matweb-aluminum-2024-t3",
         "heat_J_kgK": "matweb-aluminum-2024-t3"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -238,9 +457,7 @@
       "poisson": 0.33,
       "yield_MPa": 193.0,
       "ultimate_MPa": 228.0,
-      "compression_MPa": 193,
       "heat_J_kgK": 880,
-      "expansion_micro_per_K": 23.8,
       "conductivity_W_mK": 138,
       "directional": false,
       "refs": {
@@ -249,10 +466,31 @@
         "poisson": "mil-hdbk-5j-2003",
         "yield_MPa": "mil-hdbk-5j-2003",
         "ultimate_MPa": "mil-hdbk-5j-2003",
-        "compression_MPa": "mil-hdbk-5j-2003",
         "conductivity_W_mK": "mil-hdbk-5j-2003",
-        "expansion_micro_per_K": "nist-cryo-al",
         "heat_J_kgK": "mil-hdbk-5j-2003"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -265,7 +503,6 @@
       "poisson": 0.33,
       "yield_MPa": 276.0,
       "ultimate_MPa": 310.0,
-      "compression_MPa": 276,
       "heat_J_kgK": 896,
       "expansion_micro_per_K": 23.6,
       "conductivity_W_mK": 167,
@@ -276,10 +513,35 @@
         "poisson": "mil-hdbk-5j-2003",
         "yield_MPa": "mil-hdbk-5j-2003",
         "ultimate_MPa": "mil-hdbk-5j-2003",
-        "compression_MPa": "mil-hdbk-5j-2003",
         "conductivity_W_mK": "mil-hdbk-5j-2003",
         "expansion_micro_per_K": "nist-cryo-al",
         "heat_J_kgK": "mil-hdbk-5j-2003"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -305,6 +567,32 @@
         "conductivity_W_mK": "asm-matweb-6063-t5",
         "expansion_micro_per_K": "asm-matweb-6063-t5",
         "heat_J_kgK": "asm-matweb-6063-t5"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -319,7 +607,6 @@
       "ultimate_MPa": 572.0,
       "compression_MPa": 462,
       "heat_J_kgK": 960,
-      "expansion_micro_per_K": 23.6,
       "conductivity_W_mK": 130,
       "directional": false,
       "refs": {
@@ -330,8 +617,33 @@
         "ultimate_MPa": "mil-hdbk-5j-2003",
         "compression_MPa": "mil-hdbk-5j-2003",
         "conductivity_W_mK": "mil-hdbk-5j-2003",
-        "expansion_micro_per_K": "nist-cryo-al",
         "heat_J_kgK": "mil-hdbk-5j-2003"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -357,6 +669,32 @@
         "conductivity_W_mK": "trevisan-alsi10mg-2017",
         "expansion_micro_per_K": "trevisan-alsi10mg-2017",
         "heat_J_kgK": "trevisan-alsi10mg-2017"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -380,6 +718,29 @@
         "conductivity_W_mK": "usda-wood-handbook",
         "expansion_micro_per_K": "usda-wood-handbook",
         "heat_J_kgK": "usda-wood-handbook"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -403,6 +764,29 @@
         "conductivity_W_mK": "usda-wood-handbook",
         "expansion_micro_per_K": "usda-wood-handbook",
         "heat_J_kgK": "usda-wood-handbook"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -412,35 +796,56 @@
       "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/beryllium-s65.json",
       "density_kg_m3": 1850.0,
       "young_GPa": 287,
-      "poisson": 0.032,
       "yield_MPa": 240.0,
       "ultimate_MPa": 370.0,
-      "compression_MPa": 240,
-      "heat_J_kgK": 1820,
       "expansion_micro_per_K": 10.9,
       "conductivity_W_mK": 210,
       "directional": false,
       "refs": {
         "density_kg_m3": "azom-beryllium",
         "young_GPa": "azom-beryllium",
-        "poisson": "azom-beryllium",
         "yield_MPa": "azom-beryllium",
         "ultimate_MPa": "azom-beryllium",
-        "compression_MPa": "azom-beryllium",
         "conductivity_W_mK": "azom-beryllium",
-        "expansion_micro_per_K": "nist-cryo-be",
-        "heat_J_kgK": "nist-cryo-be"
+        "expansion_micro_per_K": "nist-cryo-be"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "range_selection",
+          "note": "Generic range does not establish S-65 grade",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=591"
+        },
+        "young_GPa": {
+          "kind": "range_selection",
+          "note": "Generic range does not establish S-65 grade",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=591"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "range_selection",
+          "note": "Generic range does not establish S-65 grade",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=591"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "range_selection",
+          "note": "Generic range does not establish S-65 grade",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=591"
+        }
       }
     },
     {
       "id": "emd-de8d2758251c",
-      "name": "Borosilicate Glass (Pyrex® / BOROFLOAT® 33) [EMD]",
+      "name": "Borosilicate Glass (BOROFLOAT® 33) [EMD]",
       "group": "Glass",
       "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/glass/borosilicate-glass.json",
       "density_kg_m3": 2230.0,
       "young_GPa": 64,
       "poisson": 0.2,
-      "ultimate_MPa": 25.0,
       "heat_J_kgK": 830,
       "expansion_micro_per_K": 3.25,
       "conductivity_W_mK": 1.2,
@@ -449,10 +854,46 @@
         "density_kg_m3": "pgo-online-borofloat",
         "young_GPa": "pgo-online-borofloat",
         "poisson": "pgo-online-borofloat",
-        "ultimate_MPa": "pgo-online-borofloat",
         "conductivity_W_mK": "pgo-online-borofloat",
         "expansion_micro_per_K": "pgo-online-borofloat",
-        "heat_J_kgK": "pgo-online-borofloat"
+        "heat_J_kgK": "pgo-online-borofloat",
+        "bending_strength_MPa": "pgo-online-borofloat"
+      },
+      "bending_strength_MPa": 25.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "corroborated",
+          "note": "SCHOTT data independently support BOROFLOAT 33. Do not extend to Pyrex.",
+          "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+        },
+        "young_GPa": {
+          "kind": "corroborated",
+          "note": "SCHOTT data independently support BOROFLOAT 33. Do not extend to Pyrex.",
+          "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+        },
+        "poisson": {
+          "kind": "corroborated",
+          "note": "SCHOTT data independently support BOROFLOAT 33. Do not extend to Pyrex.",
+          "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+        },
+        "bending_strength_MPa": {
+          "kind": "corroborated",
+          "note": "BOROFLOAT 33 bending test, DIN 52292 T1.",
+          "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+        },
+        "heat_J_kgK": {
+          "kind": "corroborated",
+          "note": "SCHOTT data independently support BOROFLOAT 33. Do not extend to Pyrex.",
+          "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+        },
+        "expansion_micro_per_K": {
+          "kind": "corroborated",
+          "note": "SCHOTT data independently support BOROFLOAT 33. Do not extend to Pyrex.",
+          "source": "https://media.schott.com/api/public/content/69b4abd8191246e3869c46c717f07b29?download=true&v=3b812f89#page=1"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -478,6 +919,32 @@
         "conductivity_W_mK": "matweb-brass-astm-b16-h02",
         "expansion_micro_per_K": "matweb-brass-astm-b16-h02",
         "heat_J_kgK": "matweb-brass-astm-b16-h02"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -503,6 +970,32 @@
         "conductivity_W_mK": "callister2020",
         "expansion_micro_per_K": "callister2020",
         "heat_J_kgK": "callister2020"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -514,7 +1007,6 @@
       "young_GPa": 3.2,
       "poisson": 0.38,
       "ultimate_MPa": 70.0,
-      "compression_MPa": 100,
       "heat_J_kgK": 1470,
       "expansion_micro_per_K": 76,
       "conductivity_W_mK": 0.19,
@@ -524,10 +1016,38 @@
         "young_GPa": "makeitfrom-acrylic",
         "poisson": "makeitfrom-acrylic",
         "ultimate_MPa": "makeitfrom-acrylic",
-        "compression_MPa": "makeitfrom-acrylic",
         "conductivity_W_mK": "makeitfrom-acrylic",
         "expansion_micro_per_K": "makeitfrom-acrylic",
-        "heat_J_kgK": "makeitfrom-acrylic"
+        "heat_J_kgK": "makeitfrom-acrylic",
+        "estimated_compression_MPa": "makeitfrom-acrylic"
+      },
+      "estimated_compression_MPa": 100,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "estimated_compression_MPa": {
+          "kind": "estimate",
+          "note": "EMD estimate without an independently verified compression test."
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -540,9 +1060,6 @@
       "poisson": 0.34,
       "yield_MPa": 69.0,
       "ultimate_MPa": 220.0,
-      "compression_MPa": 69,
-      "heat_J_kgK": 385,
-      "expansion_micro_per_K": 17.0,
       "conductivity_W_mK": 390,
       "directional": false,
       "refs": {
@@ -551,10 +1068,29 @@
         "poisson": "makeitfrom-c11000",
         "yield_MPa": "makeitfrom-c11000",
         "ultimate_MPa": "makeitfrom-c11000",
-        "compression_MPa": "makeitfrom-c11000",
-        "conductivity_W_mK": "nist-cryo-copper",
-        "expansion_micro_per_K": "nist-cryo-copper",
-        "heat_J_kgK": "nist-cryo-copper"
+        "conductivity_W_mK": "nist-cryo-copper"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "corroborated",
+          "note": "Aurubis Cu-ETP PNA 211, soft condition only. Independent match to existing rounded value.",
+          "source": "https://www.aurubis.com/dam/jcr%3A46190e64-c82a-4f86-b990-a0870243bbe8/cu-etp-c11000-pna_211-sm0008_en.pdf#page=1"
+        }
       }
     },
     {
@@ -565,19 +1101,50 @@
       "density_kg_m3": 2210.0,
       "young_GPa": 67.6,
       "poisson": 0.17,
-      "ultimate_MPa": 50.0,
       "heat_J_kgK": 767,
-      "expansion_micro_per_K": 0,
       "conductivity_W_mK": 1.31,
       "directional": false,
       "refs": {
         "density_kg_m3": "pgo-online-ule",
         "young_GPa": "pgo-online-ule",
         "poisson": "pgo-online-ule",
-        "ultimate_MPa": "pgo-online-ule",
         "conductivity_W_mK": "pgo-online-ule",
-        "expansion_micro_per_K": "pgo-online-ule",
-        "heat_J_kgK": "pgo-online-ule"
+        "heat_J_kgK": "pgo-online-ule",
+        "rupture_MPa": "pgo-online-ule",
+        "nominal_expansion_micro_per_K": "pgo-online-ule"
+      },
+      "rupture_MPa": 50.0,
+      "nominal_expansion_micro_per_K": 0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/ule.html"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/ule.html"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/ule.html"
+        },
+        "rupture_MPa": {
+          "kind": "corroborated",
+          "note": "Rounded modulus of rupture, not uniaxial tensile strength.",
+          "source": "https://www.corning.com/media/worldwide/csm/documents/7f674d33bf65415991f66861245349d32.pdf#page=3"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "nominal_expansion_micro_per_K": {
+          "kind": "nominal",
+          "note": "Mean over 5 to 35 °C, tolerance ±0.030 µm/(m·K) at 95% confidence. Do not model exact zero.",
+          "source": "https://www.corning.com/media/worldwide/csm/documents/7f674d33bf65415991f66861245349d32.pdf#page=3"
+        },
+        "conductivity_W_mK": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/ule.html"
+        }
       }
     },
     {
@@ -586,8 +1153,6 @@
       "group": "Composites",
       "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/composites/gfrp-woven.json",
       "density_kg_m3": 1800.0,
-      "young_GPa": 20.0,
-      "poisson": 0.25,
       "ultimate_MPa": 275.0,
       "compression_MPa": 448,
       "expansion_micro_per_K": 9.9,
@@ -595,12 +1160,29 @@
       "directional": true,
       "refs": {
         "density_kg_m3": "atlasfibre-g10",
-        "young_GPa": "makeitfrom-g10",
-        "poisson": "makeitfrom-g10",
         "ultimate_MPa": "atlasfibre-g10",
         "compression_MPa": "atlasfibre-g10",
         "conductivity_W_mK": "matweb-g10",
         "expansion_micro_per_K": "matweb-g10"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "checked_reference",
+          "note": "65000 psi rounded",
+          "source": "https://www.atlasfibre.com/material/g-10/"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -620,6 +1202,23 @@
         "conductivity_W_mK": "parker-oring-materials",
         "expansion_micro_per_K": "parker-oring-materials",
         "heat_J_kgK": "parker-oring-materials"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -639,6 +1238,23 @@
         "conductivity_W_mK": "parker-oring-materials",
         "expansion_micro_per_K": "parker-oring-materials",
         "heat_J_kgK": "parker-oring-materials"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -664,6 +1280,42 @@
         "conductivity_W_mK": "uddeholm-orvar-h13",
         "expansion_micro_per_K": "azom-h13-tool-steel",
         "heat_J_kgK": "makeitfrom-h13"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=9107"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "note": "LookPolymers via MatWeb, retain 45 HRC context",
+          "source": "https://www.lookpolymers.com/polymer_Bohler-Uddeholm-UDDEHOLM-ORVAR-SUPREME-Premium-AISI-H13-Hot-Work-Tool-Steel.php"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "checked_reference",
+          "note": "LookPolymers via MatWeb, retain 45 HRC context",
+          "source": "https://www.lookpolymers.com/polymer_Bohler-Uddeholm-UDDEHOLM-ORVAR-SUPREME-Premium-AISI-H13-Hot-Work-Tool-Steel.php"
+        },
+        "ultimate_MPa": {
+          "kind": "checked_reference",
+          "note": "LookPolymers via MatWeb, retain 45 HRC context",
+          "source": "https://www.lookpolymers.com/polymer_Bohler-Uddeholm-UDDEHOLM-ORVAR-SUPREME-Premium-AISI-H13-Hot-Work-Tool-Steel.php"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=9107"
+        },
+        "conductivity_W_mK": {
+          "kind": "checked_reference",
+          "note": "LookPolymers via MatWeb, retain 45 HRC context",
+          "source": "https://www.lookpolymers.com/polymer_Bohler-Uddeholm-UDDEHOLM-ORVAR-SUPREME-Premium-AISI-H13-Hot-Work-Tool-Steel.php"
+        }
       }
     },
     {
@@ -689,6 +1341,32 @@
         "conductivity_W_mK": "hightempmetals-inconel-625",
         "expansion_micro_per_K": "hightempmetals-inconel-625",
         "heat_J_kgK": "espi-inconel-625"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -714,6 +1392,36 @@
         "conductivity_W_mK": "espi-inconel-718",
         "expansion_micro_per_K": "hightempmetals-inconel-718",
         "heat_J_kgK": "espi-inconel-718"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "checked_reference",
+          "note": "Check product condition and minima before use",
+          "source": "https://www.azom.com/article.aspx?ArticleID=4459"
+        },
+        "ultimate_MPa": {
+          "kind": "checked_reference",
+          "note": "Check product condition and minima before use",
+          "source": "https://www.azom.com/article.aspx?ArticleID=4459"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -739,6 +1447,32 @@
         "conductivity_W_mK": "matweb_carpenter_invar36_coldrawn",
         "expansion_micro_per_K": "matweb_carpenter_invar36_coldrawn",
         "heat_J_kgK": "matweb_carpenter_invar36_coldrawn"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -754,6 +1488,17 @@
         "density_kg_m3": "matweb-cycom985-kevlar49",
         "young_GPa": "matweb-cycom985-kevlar49",
         "compression_MPa": "matweb-cycom985-kevlar49"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -781,29 +1526,35 @@
         "conductivity_W_mK": "matweb-az31b-h24",
         "expansion_micro_per_K": "matweb-az31b-h24",
         "heat_J_kgK": "matweb-az31b-h24"
-      }
-    },
-    {
-      "id": "emd-fabdee9b39dc",
-      "name": "Maraging Steel 300 (DMLS, Aged) [EMD]",
-      "group": "Engineering metals",
-      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/maraging-300-dmls-aged.json",
-      "density_kg_m3": 8000.0,
-      "young_GPa": 190,
-      "poisson": 0.3,
-      "yield_MPa": 2015.0,
-      "ultimate_MPa": 2115.0,
-      "expansion_micro_per_K": 10.6,
-      "conductivity_W_mK": 25.3,
-      "directional": false,
-      "refs": {
-        "density_kg_m3": "matweb-maraging-300-annealed",
-        "young_GPa": "eos-maragingsteel-ms1-official-mds",
-        "poisson": "matweb-maraging-300-annealed",
-        "yield_MPa": "eos-maragingsteel-ms1-dmls",
-        "ultimate_MPa": "eos-maragingsteel-ms1-dmls",
-        "conductivity_W_mK": "matweb-maraging-300-annealed",
-        "expansion_micro_per_K": "eos-maragingsteel-ms1-official-mds"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -816,7 +1567,6 @@
       "poisson": 0.26,
       "yield_MPa": 250.0,
       "ultimate_MPa": 400.0,
-      "compression_MPa": 250,
       "heat_J_kgK": 486,
       "expansion_micro_per_K": 11.7,
       "conductivity_W_mK": 50.2,
@@ -827,10 +1577,41 @@
         "poisson": "azom-a36",
         "yield_MPa": "azom-a36",
         "ultimate_MPa": "azom-a36",
-        "compression_MPa": "azom-a36",
         "conductivity_W_mK": "metalzenith-a36",
         "expansion_micro_per_K": "metalzenith-a36",
         "heat_J_kgK": "metalzenith-a36"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6117"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6117"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6117"
+        },
+        "yield_MPa": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6117"
+        },
+        "ultimate_MPa": {
+          "kind": "range_selection",
+          "note": "Lower bound of tensile range",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6117"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -852,6 +1633,31 @@
         "conductivity_W_mK": "pgo-online-nbk7",
         "expansion_micro_per_K": "pgo-online-nbk7",
         "heat_J_kgK": "pgo-online-nbk7"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/BK7.html"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/BK7.html"
+        },
+        "poisson": {
+          "kind": "checked_reference",
+          "source": "https://www.pgo-online.com/intl/BK7.html"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "checked_reference",
+          "note": "Expansion for -30 to 70 C",
+          "source": "https://www.pgo-online.com/intl/BK7.html"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -865,6 +1671,14 @@
       "refs": {
         "density_kg_m3": "specialmetals-nitinol-shape-memory",
         "ultimate_MPa": "specialmetals-nitinol-shape-memory"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -880,6 +1694,17 @@
         "density_kg_m3": "specialmetals-nitinol-superelastic",
         "yield_MPa": "specialmetals-nitinol-superelastic",
         "ultimate_MPa": "specialmetals-nitinol-superelastic"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -899,6 +1724,23 @@
         "conductivity_W_mK": "parker-oring-materials",
         "expansion_micro_per_K": "parker-oring-materials",
         "heat_J_kgK": "parker-oring-materials"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -926,6 +1768,41 @@
         "conductivity_W_mK": "smithmetal-pa12",
         "expansion_micro_per_K": "smithmetal-pa12",
         "heat_J_kgK": "smithmetal-pa12"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "range_selection",
+          "note": "Lower bounds of ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=753"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "range_selection",
+          "note": "Lower bounds of ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=753"
+        },
+        "compression_MPa": {
+          "kind": "range_selection",
+          "note": "Lower bounds of ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=753"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -951,6 +1828,32 @@
         "compression_MPa": "matweb-nylon6-overview",
         "expansion_micro_per_K": "matweb-nylon6-overview",
         "heat_J_kgK": "matweb-nylon6-overview"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -978,6 +1881,35 @@
         "conductivity_W_mK": "victrex-peek-450g",
         "expansion_micro_per_K": "victrex-peek-450g",
         "heat_J_kgK": "victrex-peek-450g"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1003,6 +1935,32 @@
         "conductivity_W_mK": "callister2020",
         "expansion_micro_per_K": "simplify3d-materials-guide",
         "heat_J_kgK": "callister2020"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1018,6 +1976,17 @@
         "density_kg_m3": "matweb-mirel-p1004",
         "young_GPa": "matweb-mirel-p1004",
         "ultimate_MPa": "matweb-mirel-p1004"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1043,6 +2012,32 @@
         "conductivity_W_mK": "callister2020",
         "expansion_micro_per_K": "simplify3d-materials-guide",
         "heat_J_kgK": "callister2020"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1068,6 +2063,32 @@
         "conductivity_W_mK": "matweb-polycarbonate-extruded-overview",
         "expansion_micro_per_K": "matweb-polycarbonate-extruded-overview",
         "heat_J_kgK": "matweb-polycarbonate-extruded-overview"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1079,9 +2100,7 @@
       "young_GPa": 410,
       "poisson": 0.14,
       "ultimate_MPa": 320.0,
-      "compression_MPa": 2700,
       "heat_J_kgK": 670,
-      "expansion_micro_per_K": 4.0,
       "conductivity_W_mK": 110,
       "directional": false,
       "refs": {
@@ -1089,10 +2108,40 @@
         "young_GPa": "azom-sic",
         "poisson": "azom-sic",
         "ultimate_MPa": "azom-sic",
-        "compression_MPa": "azom-sic",
         "conductivity_W_mK": "azom-sic",
-        "expansion_micro_per_K": "azom-sic",
         "heat_J_kgK": "azom-sic"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+        },
+        "young_GPa": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+        },
+        "poisson": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+        },
+        "ultimate_MPa": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+        },
+        "heat_J_kgK": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+        },
+        "conductivity_W_mK": {
+          "kind": "range_selection",
+          "note": "Representative selection from ranges",
+          "source": "https://www.azom.com/properties.aspx?ArticleID=15"
+        }
       }
     },
     {
@@ -1112,6 +2161,23 @@
         "conductivity_W_mK": "parker-oring-materials",
         "expansion_micro_per_K": "parker-oring-materials",
         "heat_J_kgK": "parker-oring-materials"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1122,23 +2188,35 @@
       "density_kg_m3": 7850.0,
       "young_GPa": 190.0,
       "poisson": 0.28,
-      "yield_MPa": 1380.0,
-      "ultimate_MPa": 1570.0,
-      "compression_MPa": 1380,
       "heat_J_kgK": 475,
       "expansion_micro_per_K": 12.3,
-      "conductivity_W_mK": 44.5,
       "directional": false,
       "refs": {
         "density_kg_m3": "azom-5160",
         "young_GPa": "azom-5160",
         "poisson": "azom-5160",
-        "yield_MPa": "makeitfrom-5160",
-        "ultimate_MPa": "makeitfrom-5160",
-        "compression_MPa": "makeitfrom-5160",
-        "conductivity_W_mK": "azom-5160",
         "expansion_micro_per_K": "azom-5160",
         "heat_J_kgK": "azom-5160"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6743"
+        },
+        "young_GPa": {
+          "kind": "range_selection",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6743"
+        },
+        "poisson": {
+          "kind": "range_selection",
+          "source": "https://www.azom.com/article.aspx?ArticleID=6743"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1162,6 +2240,29 @@
         "ultimate_MPa": "aksteel-17-4ph-h1025",
         "conductivity_W_mK": "azom-17-4ph",
         "expansion_micro_per_K": "azom-17-4ph"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1185,6 +2286,29 @@
         "conductivity_W_mK": "matweb-17-7ph-th1050",
         "expansion_micro_per_K": "matweb-17-7ph-th1050",
         "heat_J_kgK": "matweb-17-7ph-th1050"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1197,7 +2321,6 @@
       "poisson": 0.28,
       "yield_MPa": 190.0,
       "ultimate_MPa": 620.0,
-      "compression_MPa": 190,
       "heat_J_kgK": 500,
       "expansion_micro_per_K": 17.2,
       "conductivity_W_mK": 16.3,
@@ -1208,10 +2331,35 @@
         "poisson": "azom-stainless-303",
         "yield_MPa": "azom-stainless-303",
         "ultimate_MPa": "azom-stainless-303",
-        "compression_MPa": "azom-stainless-303",
         "conductivity_W_mK": "azom-stainless-303",
         "expansion_micro_per_K": "theworldmaterial-303",
         "heat_J_kgK": "theworldmaterial-303"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1224,7 +2372,6 @@
       "poisson": 0.29,
       "yield_MPa": 205.0,
       "ultimate_MPa": 515.0,
-      "compression_MPa": 205,
       "heat_J_kgK": 500,
       "expansion_micro_per_K": 17.2,
       "conductivity_W_mK": 16.2,
@@ -1235,10 +2382,43 @@
         "poisson": "azom-stainless-304",
         "yield_MPa": "azom-stainless-304",
         "ultimate_MPa": "azom-stainless-304",
-        "compression_MPa": "azom-stainless-304",
         "conductivity_W_mK": "nist-cryo-ss304",
         "expansion_micro_per_K": "nist-cryo-ss304",
         "heat_J_kgK": "nist-cryo-ss304"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "note": "Check minimum vs typical interpretation",
+          "source": "https://www.azom.com/article.aspx?ArticleID=965"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "note": "Check minimum vs typical interpretation",
+          "source": "https://www.azom.com/article.aspx?ArticleID=965"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "checked_reference",
+          "note": "Check minimum vs typical interpretation",
+          "source": "https://www.azom.com/article.aspx?ArticleID=965"
+        },
+        "ultimate_MPa": {
+          "kind": "checked_reference",
+          "note": "Check minimum vs typical interpretation",
+          "source": "https://www.azom.com/article.aspx?ArticleID=965"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1262,31 +2442,34 @@
         "conductivity_W_mK": "azom-stainless-316",
         "expansion_micro_per_K": "azom-stainless-316",
         "heat_J_kgK": "matweb-stainless-316"
-      }
-    },
-    {
-      "id": "emd-5c8ce1967f49",
-      "name": "Stainless Steel 316L (DMLS) [EMD]",
-      "group": "Engineering metals",
-      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/stainless-316l-dmls.json",
-      "density_kg_m3": 8000.0,
-      "young_GPa": 193,
-      "poisson": 0.26,
-      "yield_MPa": 172.0,
-      "ultimate_MPa": 483.0,
-      "heat_J_kgK": 500,
-      "expansion_micro_per_K": 15.9,
-      "conductivity_W_mK": 16.3,
-      "directional": false,
-      "refs": {
-        "density_kg_m3": "matweb-stainless-316",
-        "young_GPa": "azom-stainless-316",
-        "poisson": "spacematdb-316",
-        "yield_MPa": "protolabs-316l-dmls",
-        "ultimate_MPa": "protolabs-316l-dmls",
-        "conductivity_W_mK": "azom-stainless-316",
-        "expansion_micro_per_K": "azom-stainless-316",
-        "heat_J_kgK": "matweb-stainless-316"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "range_selection",
+          "note": "A listed proof minimum. Confirm product form.",
+          "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+        },
+        "conductivity_W_mK": {
+          "kind": "checked_reference",
+          "source": "https://www.azom.com/article.aspx?ArticleID=2868"
+        }
       }
     },
     {
@@ -1300,6 +2483,18 @@
       "refs": {
         "density_kg_m3": "synfoam-official-sw-product-page",
         "compression_MPa": "synfoam-official-sw-product-page"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "checked_reference",
+          "note": "Nominal 9 lb/ft3, 300 psi rounded",
+          "source": "https://synfoam.com/Products/SynFoam_SW"
+        },
+        "compression_MPa": {
+          "kind": "checked_reference",
+          "note": "Nominal 9 lb/ft3, 300 psi rounded",
+          "source": "https://synfoam.com/Products/SynFoam_SW"
+        }
       }
     },
     {
@@ -1327,6 +2522,35 @@
         "conductivity_W_mK": "nist-cryo-ti64",
         "expansion_micro_per_K": "nist-cryo-ti64",
         "heat_J_kgK": "asm-matweb-ti64"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1352,31 +2576,32 @@
         "conductivity_W_mK": "titanium-ti-6al-4v-grade-5-sta-html-source-file",
         "expansion_micro_per_K": "titanium-ti-6al-4v-grade-5-sta-html-source-file",
         "heat_J_kgK": "titanium-ti-6al-4v-grade-5-sta-html-source-file"
-      }
-    },
-    {
-      "id": "emd-c1e40890ea59",
-      "name": "Titanium Ti-6Al-4V Grade 5 (DMLS, Heat Treated) [EMD]",
-      "group": "Engineering metals",
-      "source": "https://github.com/scroberts/Engineering-Materials-Database/blob/969155d8de5767f0d2a44c6dd7378c3dc9bae531/materials/metals/titanium-ti64-dmls-heat-treated.json",
-      "density_kg_m3": 4400.0,
-      "young_GPa": 114,
-      "poisson": 0.342,
-      "yield_MPa": 990.0,
-      "ultimate_MPa": 1080.0,
-      "heat_J_kgK": 560,
-      "expansion_micro_per_K": 9.0,
-      "conductivity_W_mK": 6.7,
-      "directional": false,
-      "refs": {
-        "density_kg_m3": "eos-titanium-ti64-grade5-official-mds",
-        "young_GPa": "asm-matweb-ti64",
-        "poisson": "asm-matweb-ti64",
-        "yield_MPa": "eos-titanium-ti64-grade5-official-mds",
-        "ultimate_MPa": "eos-titanium-ti64-grade5-official-mds",
-        "conductivity_W_mK": "nist-cryo-ti64",
-        "expansion_micro_per_K": "eos-titanium-ti64-grade5-official-mds",
-        "heat_J_kgK": "asm-matweb-ti64"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1400,6 +2625,29 @@
         "conductivity_W_mK": "matweb-coorstek-aci-co6-wc",
         "expansion_micro_per_K": "matweb-coorstek-aci-co6-wc",
         "heat_J_kgK": "matweb-coorstek-aci-co6-wc"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1421,6 +2669,26 @@
         "yield_MPa": "matweb-gar-dur-uhmwpe",
         "ultimate_MPa": "matweb-gar-dur-uhmwpe",
         "expansion_micro_per_K": "matweb-gar-dur-uhmwpe"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "yield_MPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1432,7 +2700,6 @@
       "young_GPa": 3.1,
       "poisson": 0.41,
       "ultimate_MPa": 86.2,
-      "compression_MPa": 133,
       "heat_J_kgK": 1130,
       "expansion_micro_per_K": 54,
       "conductivity_W_mK": 0.35,
@@ -1442,10 +2709,39 @@
         "young_GPa": "dupont-vespel-s-handbook",
         "poisson": "dupont-vespel-s-handbook",
         "ultimate_MPa": "dupont-vespel-s-handbook",
-        "compression_MPa": "dupont-vespel-s-handbook",
         "conductivity_W_mK": "dupont-vespel-s-handbook",
         "expansion_micro_per_K": "dupont-vespel-s-handbook",
-        "heat_J_kgK": "dupont-vespel-s-handbook"
+        "heat_J_kgK": "dupont-vespel-s-handbook",
+        "compression_stress_10pct_MPa": "dupont-vespel-s-handbook"
+      },
+      "compression_stress_10pct_MPa": 133,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_stress_10pct_MPa": {
+          "kind": "corroborated",
+          "note": "ISO shapes, ASTM D695 at 23 °C and 10% strain. Appendix B, Table 1. Rounded as in EMD.",
+          "source": "https://www.dupont.com/content/dam/dupont/amer/us/en/vespel/public/documents/en/DuPont%20Vespel%C2%AE%20S%20Line%20Design%20Handbook.pdf#page=45"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1456,7 +2752,6 @@
       "density_kg_m3": 1600.0,
       "young_GPa": 3.275,
       "ultimate_MPa": 58.5,
-      "compression_MPa": 127.6,
       "expansion_micro_per_K": 52,
       "conductivity_W_mK": 0.47,
       "directional": false,
@@ -1464,9 +2759,32 @@
         "density_kg_m3": "dupont-vespel-sp3-datasheet",
         "young_GPa": "dupont-vespel-sp3-datasheet",
         "ultimate_MPa": "dupont-vespel-sp3-datasheet",
-        "compression_MPa": "dupont-vespel-sp3-datasheet",
         "conductivity_W_mK": "dupont-vespel-sp3-datasheet",
-        "expansion_micro_per_K": "dupont-vespel-sp3-datasheet"
+        "expansion_micro_per_K": "dupont-vespel-sp3-datasheet",
+        "compression_stress_10pct_MPa": "dupont-vespel-sp3-datasheet"
+      },
+      "compression_stress_10pct_MPa": 127.6,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "ultimate_MPa": {
+          "kind": "compilation"
+        },
+        "compression_stress_10pct_MPa": {
+          "kind": "corroborated",
+          "note": "ISO shapes, ASTM D695 at 23 °C and 10% strain. Appendix B, Table 1. Rounded as in EMD.",
+          "source": "https://www.dupont.com/content/dam/dupont/amer/us/en/vespel/public/documents/en/DuPont%20Vespel%C2%AE%20S%20Line%20Design%20Handbook.pdf#page=45"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     },
     {
@@ -1488,6 +2806,26 @@
         "conductivity_W_mK": "schott-zerodur",
         "expansion_micro_per_K": "schott-zerodur",
         "heat_J_kgK": "schott-zerodur"
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "compilation"
+        },
+        "young_GPa": {
+          "kind": "compilation"
+        },
+        "poisson": {
+          "kind": "compilation"
+        },
+        "heat_J_kgK": {
+          "kind": "compilation"
+        },
+        "expansion_micro_per_K": {
+          "kind": "compilation"
+        },
+        "conductivity_W_mK": {
+          "kind": "compilation"
+        }
       }
     }
   ]

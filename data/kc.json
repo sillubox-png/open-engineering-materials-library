@@ -14,7 +14,24 @@
       "yield_MPa": 999.73981,
       "ultimate_MPa": 1068.68738,
       "grade": "15-5PH",
-      "condition": "H1025"
+      "condition": "H1025",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-c78f417dc56f",
@@ -27,7 +44,24 @@
       "yield_MPa": 723.94952,
       "ultimate_MPa": 930.79223,
       "grade": "15-5PH",
-      "condition": "H1150"
+      "condition": "H1150",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-4b693ae4acb2",
@@ -40,7 +74,24 @@
       "yield_MPa": 1172.10874,
       "ultimate_MPa": 1310.00389,
       "grade": "15-5PH",
-      "condition": "H900"
+      "condition": "H900",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-5c1e6c4f7019",
@@ -53,7 +104,28 @@
       "yield_MPa": 999.73981,
       "ultimate_MPa": 1068.68738,
       "grade": "17-4PH",
-      "condition": "H1025"
+      "condition": "H1025",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "corroborated",
+          "note": "ARMCO Table 3 bar minima in ksi, not typicals. Product form absent in KC. No proof of original provenance.",
+          "source": "https://www.aksteel.nl/files/downloads/clf_datasheet_armco_17-4_ph_pdb_euro_102022_89.pdf#page=5"
+        },
+        "ultimate_MPa": {
+          "kind": "corroborated",
+          "note": "ARMCO Table 3 bar minima in ksi, not typicals. Product form absent in KC. No proof of original provenance.",
+          "source": "https://www.aksteel.nl/files/downloads/clf_datasheet_armco_17-4_ph_pdb_euro_102022_89.pdf#page=5"
+        }
+      }
     },
     {
       "id": "kc-7e877b3372ca",
@@ -66,7 +138,28 @@
       "yield_MPa": 723.94952,
       "ultimate_MPa": 930.79223,
       "grade": "17-4PH",
-      "condition": "H1150"
+      "condition": "H1150",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "corroborated",
+          "note": "ARMCO Table 3 bar minima in ksi, not typicals. Product form absent in KC. No proof of original provenance.",
+          "source": "https://www.aksteel.nl/files/downloads/clf_datasheet_armco_17-4_ph_pdb_euro_102022_89.pdf#page=5"
+        },
+        "ultimate_MPa": {
+          "kind": "corroborated",
+          "note": "ARMCO Table 3 bar minima in ksi, not typicals. Product form absent in KC. No proof of original provenance.",
+          "source": "https://www.aksteel.nl/files/downloads/clf_datasheet_armco_17-4_ph_pdb_euro_102022_89.pdf#page=5"
+        }
+      }
     },
     {
       "id": "kc-0d416d7cf668",
@@ -79,7 +172,28 @@
       "yield_MPa": 1172.10874,
       "ultimate_MPa": 1310.00389,
       "grade": "17-4PH",
-      "condition": "H900"
+      "condition": "H900",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "corroborated",
+          "note": "ARMCO Table 3 bar minima in ksi, not typicals. Product form absent in KC. No proof of original provenance.",
+          "source": "https://www.aksteel.nl/files/downloads/clf_datasheet_armco_17-4_ph_pdb_euro_102022_89.pdf#page=5"
+        },
+        "ultimate_MPa": {
+          "kind": "corroborated",
+          "note": "ARMCO Table 3 bar minima in ksi, not typicals. Product form absent in KC. No proof of original provenance.",
+          "source": "https://www.aksteel.nl/files/downloads/clf_datasheet_armco_17-4_ph_pdb_euro_102022_89.pdf#page=5"
+        }
+      }
     },
     {
       "id": "kc-747175c8c245",
@@ -92,7 +206,24 @@
       "yield_MPa": 1034.21359,
       "ultimate_MPa": 1220.37204,
       "grade": "17-7PH",
-      "condition": "TH1050"
+      "condition": "TH1050",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-e8875fcd63d9",
@@ -105,7 +236,24 @@
       "yield_MPa": 124.10563,
       "ultimate_MPa": 310.26408,
       "grade": "70_30_Copper-Nickel",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-9f99c9316f5d",
@@ -118,7 +266,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 448.15922,
       "grade": "70_30_Copper-Nickel",
-      "condition": "Cold_worked"
+      "condition": "Cold_worked",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-5ee089b4fb65",
@@ -131,7 +296,24 @@
       "yield_MPa": 103.42136,
       "ultimate_MPa": 2620.00777,
       "grade": "90_10_Copper-Nickel",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-0077ecaf57d1",
@@ -144,7 +326,24 @@
       "yield_MPa": 206.84272,
       "ultimate_MPa": 344.73786,
       "grade": "90_10_Copper-Nickel",
-      "condition": "Cold_worked"
+      "condition": "Cold_worked",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-097b57ee5e29",
@@ -157,7 +356,24 @@
       "yield_MPa": 655.00194,
       "ultimate_MPa": 965.26602,
       "grade": "A-286",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-9279d159b08e",
@@ -170,7 +386,24 @@
       "yield_MPa": 193.0532,
       "ultimate_MPa": 330.94835,
       "grade": "AISI_1020",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-8135508a3c78",
@@ -183,7 +416,24 @@
       "yield_MPa": 413.68544,
       "ultimate_MPa": 482.63301,
       "grade": "AISI_1020",
-      "condition": "Cold"
+      "condition": "Cold",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-e2032d50e87f",
@@ -196,7 +446,24 @@
       "yield_MPa": 220.63223,
       "ultimate_MPa": 344.73786,
       "grade": "AISI_1020",
-      "condition": "Hot"
+      "condition": "Hot",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-636e001e418c",
@@ -209,7 +476,24 @@
       "yield_MPa": 234.42175,
       "ultimate_MPa": 379.21165,
       "grade": "AISI_1020",
-      "condition": "Norm"
+      "condition": "Norm",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-76d78c64c7f6",
@@ -222,7 +506,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 448.15922,
       "grade": "AISI_1020",
-      "condition": "Stress_rel"
+      "condition": "Stress_rel",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-095bf4a47814",
@@ -235,7 +536,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 517.1068,
       "grade": "AISI_201",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-7ead3c569647",
@@ -248,7 +566,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 517.1068,
       "grade": "AISI_202",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-fd7be0bf723e",
@@ -261,7 +596,24 @@
       "yield_MPa": 206.84272,
       "ultimate_MPa": 517.1068,
       "grade": "AISI_302",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-a7e6dc1d92b7",
@@ -274,7 +626,24 @@
       "yield_MPa": 206.84272,
       "ultimate_MPa": 517.1068,
       "grade": "AISI_304",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-98d59d206126",
@@ -287,7 +656,24 @@
       "yield_MPa": 172.36893,
       "ultimate_MPa": 482.63301,
       "grade": "AISI_304L",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-961b87952db1",
@@ -300,7 +686,24 @@
       "yield_MPa": 206.84272,
       "ultimate_MPa": 517.1068,
       "grade": "AISI_316",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-3c41a545a23c",
@@ -313,7 +716,24 @@
       "yield_MPa": 172.36893,
       "ultimate_MPa": 482.63301,
       "grade": "AISI_316L",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-4bc30dde9e08",
@@ -326,7 +746,24 @@
       "yield_MPa": 172.36893,
       "ultimate_MPa": 413.68544,
       "grade": "AISI_405",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-41e445ad1bd5",
@@ -339,7 +776,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 482.63301,
       "grade": "AISI_410",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-a54eeec9775d",
@@ -352,7 +806,24 @@
       "yield_MPa": 551.58058,
       "ultimate_MPa": 689.47573,
       "grade": "AISI_410",
-      "condition": "Tempered"
+      "condition": "Tempered",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-bf84648dc421",
@@ -365,7 +836,24 @@
       "yield_MPa": 379.21165,
       "ultimate_MPa": 517.1068,
       "grade": "AISI_4130",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-2aa533c78ba9",
@@ -378,7 +866,24 @@
       "yield_MPa": 482.63301,
       "ultimate_MPa": 620.52816,
       "grade": "AISI_4130",
-      "condition": "Hot"
+      "condition": "Hot",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-3c569a4950d7",
@@ -391,7 +896,24 @@
       "yield_MPa": 413.68544,
       "ultimate_MPa": 620.52816,
       "grade": "AISI_4130",
-      "condition": "Norm"
+      "condition": "Norm",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-73e464628dbc",
@@ -404,7 +926,24 @@
       "yield_MPa": 586.05437,
       "ultimate_MPa": 723.94952,
       "grade": "AISI_4130",
-      "condition": "Stress_rel"
+      "condition": "Stress_rel",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-03bc57e31346",
@@ -417,7 +956,24 @@
       "yield_MPa": 413.68544,
       "ultimate_MPa": 551.58058,
       "grade": "AISI_4140",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-56f7d080686e",
@@ -430,7 +986,24 @@
       "yield_MPa": 620.52816,
       "ultimate_MPa": 827.37088,
       "grade": "AISI_4140",
-      "condition": "Hot"
+      "condition": "Hot",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-c5b4b8615b7c",
@@ -443,7 +1016,24 @@
       "yield_MPa": 620.52816,
       "ultimate_MPa": 827.37088,
       "grade": "AISI_4140",
-      "condition": "Norm"
+      "condition": "Norm",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-37dfb070cddb",
@@ -456,7 +1046,24 @@
       "yield_MPa": 689.47573,
       "ultimate_MPa": 827.37088,
       "grade": "AISI_4140",
-      "condition": "Stress_rel"
+      "condition": "Stress_rel",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-7830e65ff117",
@@ -469,7 +1076,24 @@
       "yield_MPa": 206.84272,
       "ultimate_MPa": 413.68544,
       "grade": "AISI_430",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-bd6456a915d6",
@@ -482,7 +1106,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 448.15922,
       "grade": "AISI_446",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-fb922302e674",
@@ -494,7 +1135,21 @@
       "poisson": 0.26,
       "ultimate_MPa": 124.10563,
       "grade": "ASTM_A159",
-      "condition": "G1800"
+      "condition": "G1800",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1606019d8d72",
@@ -506,7 +1161,21 @@
       "poisson": 0.26,
       "ultimate_MPa": 172.36893,
       "grade": "ASTM_A159",
-      "condition": "G2500"
+      "condition": "G2500",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-2339a4287a46",
@@ -518,7 +1187,21 @@
       "poisson": 0.26,
       "ultimate_MPa": 206.84272,
       "grade": "ASTM_A159",
-      "condition": "G3000"
+      "condition": "G3000",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-76613a0780a0",
@@ -530,7 +1213,21 @@
       "poisson": 0.26,
       "ultimate_MPa": 241.31651,
       "grade": "ASTM_A159",
-      "condition": "G3500"
+      "condition": "G3500",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-19f3c8f30dd0",
@@ -542,7 +1239,21 @@
       "poisson": 0.26,
       "ultimate_MPa": 275.79029,
       "grade": "ASTM_A159",
-      "condition": "G4000"
+      "condition": "G4000",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-4adafc4f6913",
@@ -555,7 +1266,24 @@
       "yield_MPa": 317.15884,
       "ultimate_MPa": 461.94874,
       "grade": "ASTM_A242",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1d22a94e6652",
@@ -568,7 +1296,24 @@
       "yield_MPa": 310.26408,
       "ultimate_MPa": 517.1068,
       "grade": "ASTM_A302",
-      "condition": "Grade_A"
+      "condition": "Grade_A",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-919326ce703a",
@@ -581,7 +1326,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 551.58058,
       "grade": "ASTM_A302",
-      "condition": "Grade_B"
+      "condition": "Grade_B",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1fb914fbc8cc",
@@ -594,7 +1356,24 @@
       "yield_MPa": 248.21126,
       "ultimate_MPa": 399.89592,
       "grade": "ASTM_A36",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-d75fce39ee61",
@@ -607,7 +1386,24 @@
       "yield_MPa": 689.47573,
       "ultimate_MPa": 758.4233,
       "grade": "ASTM_A514",
-      "condition": "Tempered"
+      "condition": "Tempered",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-674069e2eff7",
@@ -620,7 +1416,24 @@
       "yield_MPa": 262.00078,
       "ultimate_MPa": 482.63301,
       "grade": "ASTM_A516",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-964c9fdbc92d",
@@ -633,7 +1446,24 @@
       "yield_MPa": 689.47573,
       "ultimate_MPa": 792.89709,
       "grade": "ASTM_A517",
-      "condition": "Grade_F"
+      "condition": "Grade_F",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-f8a6710a56ff",
@@ -646,7 +1476,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 551.58058,
       "grade": "ASTM_A533",
-      "condition": "Class_1"
+      "condition": "Class_1",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-b40273d7eea3",
@@ -659,7 +1506,24 @@
       "yield_MPa": 482.63301,
       "ultimate_MPa": 620.52816,
       "grade": "ASTM_A533",
-      "condition": "Class_2"
+      "condition": "Class_2",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-de19d3ad7ec9",
@@ -672,7 +1536,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 448.15922,
       "grade": "ASTM_A572",
-      "condition": "Grade_50"
+      "condition": "Grade_50",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-943dd8c81492",
@@ -685,7 +1566,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 482.63301,
       "grade": "ASTM_A588",
-      "condition": "default"
+      "condition": "default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-c003ad6ec673",
@@ -698,7 +1596,24 @@
       "yield_MPa": 379.21165,
       "ultimate_MPa": 517.1068,
       "grade": "ASTM_A633",
-      "condition": "Grade_E"
+      "condition": "Grade_E",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-0b851aff54b9",
@@ -711,7 +1626,24 @@
       "yield_MPa": 689.47573,
       "ultimate_MPa": 758.4233,
       "grade": "ASTM_A656",
-      "condition": "Grade_100"
+      "condition": "Grade_100",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1782ae5c9893",
@@ -724,7 +1656,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 413.68544,
       "grade": "ASTM_A656",
-      "condition": "Grade_50"
+      "condition": "Grade_50",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-a962e7b37e5e",
@@ -737,7 +1686,24 @@
       "yield_MPa": 413.68544,
       "ultimate_MPa": 482.63301,
       "grade": "ASTM_A656",
-      "condition": "Grade_60"
+      "condition": "Grade_60",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-890d59f3ba93",
@@ -750,7 +1716,24 @@
       "yield_MPa": 482.63301,
       "ultimate_MPa": 551.58058,
       "grade": "ASTM_A656",
-      "condition": "Grade_70"
+      "condition": "Grade_70",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-fbd9a3e73eb9",
@@ -763,7 +1746,24 @@
       "yield_MPa": 551.58058,
       "ultimate_MPa": 620.52816,
       "grade": "ASTM_A656",
-      "condition": "Grade_80"
+      "condition": "Grade_80",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-c25178bcea4c",
@@ -776,7 +1776,24 @@
       "yield_MPa": 551.58058,
       "ultimate_MPa": 586.05437,
       "grade": "ASTM_A710",
-      "condition": "Grade_A"
+      "condition": "Grade_A",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-f288af732d1f",
@@ -789,7 +1806,24 @@
       "yield_MPa": 406.79068,
       "ultimate_MPa": 461.94874,
       "grade": "2014",
-      "condition": "T6"
+      "condition": "T6",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-942fa79c6a11",
@@ -802,7 +1836,24 @@
       "yield_MPa": 406.79068,
       "ultimate_MPa": 461.94874,
       "grade": "2014",
-      "condition": "T651"
+      "condition": "T651",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-acae284af608",
@@ -815,7 +1866,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 427.47495,
       "grade": "2024",
-      "condition": "T4"
+      "condition": "T4",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-3d5cf729f585",
@@ -828,7 +1896,24 @@
       "yield_MPa": 158.57942,
       "ultimate_MPa": 262.00078,
       "grade": "5052",
-      "condition": "H32"
+      "condition": "H32",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-7b399df344d6",
@@ -841,7 +1926,24 @@
       "yield_MPa": 213.73748,
       "ultimate_MPa": 303.36932,
       "grade": "5083",
-      "condition": "H116"
+      "condition": "H116",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-131b351ec1ab",
@@ -854,7 +1956,24 @@
       "yield_MPa": 213.73748,
       "ultimate_MPa": 386.10641,
       "grade": "5083",
-      "condition": "H32"
+      "condition": "H32",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-09450bd6fa91",
@@ -867,7 +1986,24 @@
       "yield_MPa": 213.73748,
       "ultimate_MPa": 303.36932,
       "grade": "5083",
-      "condition": "H321"
+      "condition": "H321",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-77b5c7b19ae1",
@@ -880,7 +2016,24 @@
       "yield_MPa": 110.31612,
       "ultimate_MPa": 179.26369,
       "grade": "6061",
-      "condition": "T4"
+      "condition": "T4",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-fb8790bd4fe0",
@@ -893,7 +2046,24 @@
       "yield_MPa": 241.31651,
       "ultimate_MPa": 262.00078,
       "grade": "6061",
-      "condition": "T6"
+      "condition": "T6",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-24309ccfde6c",
@@ -906,7 +2076,24 @@
       "yield_MPa": 468.8435,
       "ultimate_MPa": 537.79107,
       "grade": "7075",
-      "condition": "T6"
+      "condition": "T6",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-e514cd4c2a39",
@@ -919,7 +2106,24 @@
       "yield_MPa": 468.8435,
       "ultimate_MPa": 537.79107,
       "grade": "7075",
-      "condition": "T651"
+      "condition": "T651",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-ed4f5f28db57",
@@ -932,7 +2136,24 @@
       "yield_MPa": 448.15922,
       "ultimate_MPa": 655.00194,
       "grade": "Alloy_2205",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-9089a9cd80db",
@@ -945,7 +2166,24 @@
       "yield_MPa": 220.63223,
       "ultimate_MPa": 586.05437,
       "grade": "Aluminum_Bronze",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-d6c74e034374",
@@ -958,7 +2196,24 @@
       "yield_MPa": 517.1068,
       "ultimate_MPa": 586.05437,
       "grade": "Beryllium_Copper",
-      "condition": "Heat_treated"
+      "condition": "Heat_treated",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-da1cffe586df",
@@ -971,7 +2226,24 @@
       "yield_MPa": 965.26602,
       "ultimate_MPa": 1137.63495,
       "grade": "Beryllium_Copper",
-      "condition": "Precipiation_heat_treated"
+      "condition": "Precipiation_heat_treated",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1d2754b24e2f",
@@ -984,7 +2256,24 @@
       "yield_MPa": 551.58058,
       "ultimate_MPa": 758.4233,
       "grade": "Ferrallium_225",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-b545b0afa43a",
@@ -996,7 +2285,21 @@
       "poisson": 0.29,
       "yield_MPa": 689.47573,
       "grade": "HY-100",
-      "condition": "Default"
+      "condition": "Default",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-4699536b5b9b",
@@ -1009,7 +2312,24 @@
       "yield_MPa": 282.68505,
       "ultimate_MPa": 689.47573,
       "grade": "Hastelloy_C-276",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-77f9a9e7267e",
@@ -1022,7 +2342,24 @@
       "yield_MPa": 379.21165,
       "ultimate_MPa": 758.4233,
       "grade": "Inconel_625",
-      "condition": "Grade_1"
+      "condition": "Grade_1",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-2414906d44dd",
@@ -1035,7 +2372,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 689.47573,
       "grade": "Inconel_625",
-      "condition": "Grade_2"
+      "condition": "Grade_2",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-69bfa56495f7",
@@ -1048,7 +2402,24 @@
       "yield_MPa": 586.05437,
       "ultimate_MPa": 827.37088,
       "grade": "Inconel_686",
-      "condition": "Grade_1"
+      "condition": "Grade_1",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-4f96f37101b7",
@@ -1061,7 +2432,24 @@
       "yield_MPa": 861.84466,
       "ultimate_MPa": 930.79223,
       "grade": "Inconel_686",
-      "condition": "Grade_2"
+      "condition": "Grade_2",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-f2e5ee929401",
@@ -1074,7 +2462,24 @@
       "yield_MPa": 1034.21359,
       "ultimate_MPa": 1103.16117,
       "grade": "Inconel_686",
-      "condition": "Grade_3"
+      "condition": "Grade_3",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-bcf1752132b4",
@@ -1087,7 +2492,24 @@
       "yield_MPa": 827.37088,
       "ultimate_MPa": 1034.21359,
       "grade": "Inconel_718",
-      "condition": "Annealed_aged"
+      "condition": "Annealed_aged",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-aacbdd901dd5",
@@ -1100,7 +2522,24 @@
       "yield_MPa": 1034.21359,
       "ultimate_MPa": 1241.05631,
       "grade": "Inconel_718",
-      "condition": "Heat_treated"
+      "condition": "Heat_treated",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1542a2c500ac",
@@ -1113,7 +2552,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 517.1068,
       "grade": "Inconel_725",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-76be047e5932",
@@ -1126,7 +2582,24 @@
       "yield_MPa": 827.37088,
       "ultimate_MPa": 1034.21359,
       "grade": "Inconel_725",
-      "condition": "Annealed_aged"
+      "condition": "Annealed_aged",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-cfe6e0a8f24e",
@@ -1139,7 +2612,24 @@
       "yield_MPa": 172.36893,
       "ultimate_MPa": 517.1068,
       "grade": "Monel_400",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-2ce4251fa158",
@@ -1152,7 +2642,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 551.58058,
       "grade": "Monel_400",
-      "condition": "Cold_worked"
+      "condition": "Cold_worked",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-b1c756ab2d91",
@@ -1165,7 +2672,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 517.1068,
       "grade": "Monel_400",
-      "condition": "Hot"
+      "condition": "Hot",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-7cd3584bb979",
@@ -1178,7 +2702,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 551.58058,
       "grade": "Monel_400",
-      "condition": "Stress_rel"
+      "condition": "Stress_rel",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-6c6c85577602",
@@ -1191,7 +2732,24 @@
       "yield_MPa": 586.05437,
       "ultimate_MPa": 896.31845,
       "grade": "Monel_K-500",
-      "condition": "Annealed_aged"
+      "condition": "Annealed_aged",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-1abe2eece4f9",
@@ -1204,7 +2762,24 @@
       "yield_MPa": 689.47573,
       "ultimate_MPa": 965.26602,
       "grade": "Monel_K-500",
-      "condition": "Cold_worked_aged"
+      "condition": "Cold_worked_aged",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-6359b1d5cde0",
@@ -1217,7 +2792,24 @@
       "yield_MPa": 234.42175,
       "ultimate_MPa": 620.52816,
       "grade": "Nickel_Aluminum_Bronze_632",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-b36f82b7cedb",
@@ -1230,7 +2822,24 @@
       "yield_MPa": 344.73786,
       "ultimate_MPa": 620.52816,
       "grade": "Nickel_Aluminum_Bronze_632",
-      "condition": "Quenched_Hardened"
+      "condition": "Quenched_Hardened",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-68a72b3c8edb",
@@ -1243,7 +2852,24 @@
       "yield_MPa": 586.05437,
       "ultimate_MPa": 689.47573,
       "grade": "Ti-5-1-1-1",
-      "condition": "Grade_32"
+      "condition": "Grade_32",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-6611cc9b2d3a",
@@ -1256,7 +2882,24 @@
       "yield_MPa": 758.4233,
       "ultimate_MPa": 792.89709,
       "grade": "Ti-5Al-2_5Sn",
-      "condition": "Annealed"
+      "condition": "Annealed",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-f68340b36732",
@@ -1269,7 +2912,24 @@
       "yield_MPa": 758.4233,
       "ultimate_MPa": 827.37088,
       "grade": "Ti-6Al-4V_ELI",
-      "condition": "Grade_23"
+      "condition": "Grade_23",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-985ee342a48b",
@@ -1282,7 +2942,24 @@
       "yield_MPa": 827.37088,
       "ultimate_MPa": 896.31845,
       "grade": "Ti-6Al-4V",
-      "condition": "Grade_5"
+      "condition": "Grade_5",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     },
     {
       "id": "kc-2a5dfed2c3a0",
@@ -1295,7 +2972,24 @@
       "yield_MPa": 275.79029,
       "ultimate_MPa": 344.73786,
       "grade": "Pure",
-      "condition": "Grade_2"
+      "condition": "Grade_2",
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "unverified"
+        },
+        "young_GPa": {
+          "kind": "unverified"
+        },
+        "poisson": {
+          "kind": "unverified"
+        },
+        "yield_MPa": {
+          "kind": "unverified"
+        },
+        "ultimate_MPa": {
+          "kind": "unverified"
+        }
+      }
     }
   ]
 }

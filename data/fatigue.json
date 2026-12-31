@@ -34,7 +34,27 @@
     "tested_amplitude_MPa": [
       510.0,
       650.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "failures": {
+        "kind": "experiment"
+      },
+      "runouts": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB006": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -71,7 +91,27 @@
     "tested_amplitude_MPa": [
       429.8,
       627.1
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "failures": {
+        "kind": "experiment"
+      },
+      "runouts": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB007": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -108,7 +148,27 @@
     "tested_amplitude_MPa": [
       500.0,
       700.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "failures": {
+        "kind": "experiment"
+      },
+      "runouts": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB008": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -145,7 +205,27 @@
     "tested_amplitude_MPa": [
       490.0,
       700.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "failures": {
+        "kind": "experiment"
+      },
+      "runouts": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB016": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -182,7 +262,27 @@
     "tested_amplitude_MPa": [
       490.0,
       700.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "failures": {
+        "kind": "experiment"
+      },
+      "runouts": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB110": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -223,7 +323,30 @@
     "tested_amplitude_MPa": [
       450,
       750
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "certificate_MPa": {
+        "kind": "certificate"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "failures": {
+        "kind": "experiment"
+      },
+      "runouts": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB005_table": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -270,7 +393,21 @@
     "tested_amplitude_MPa": [
       510.0,
       650.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB008_table": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -317,7 +454,21 @@
     "tested_amplitude_MPa": [
       490.0,
       700.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "FAB016_table": {
     "source": "https://doi.org/10.5281/zenodo.23603840",
@@ -364,7 +515,21 @@
     "tested_amplitude_MPa": [
       490.0,
       700.0
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "fitted"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "51CrV4_ax150": {
     "source": "https://www.mdpi.com/2075-4701/15/2/152",
@@ -395,7 +560,18 @@
     "basis": "Published axial fit, high scatter. R squared = 0.4361",
     "license": "CC-BY-4.0",
     "attribution": "docs/FATIGUE.md",
-    "series": "51CrV4_ax150"
+    "series": "51CrV4_ax150",
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "published_fit"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "A37JC_RD": {
     "source": "https://doi.org/10.3390/met13030621",
@@ -426,7 +602,21 @@
     "tested_amplitude_MPa": [
       222.67,
       279.69
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "published_fit"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   },
   "A37JC_TD": {
     "source": "https://doi.org/10.3390/met13030621",
@@ -457,6 +647,20 @@
     "tested_amplitude_MPa": [
       186.06,
       311.15
-    ]
+    ],
+    "evidence": {
+      "fatigue.curve": {
+        "kind": "published_fit"
+      },
+      "checks_MPa_cycles": {
+        "kind": "derived"
+      },
+      "tested_amplitude_MPa": {
+        "kind": "experiment"
+      },
+      "R": {
+        "kind": "experiment"
+      }
+    }
   }
 }

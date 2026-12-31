@@ -6,7 +6,7 @@ The preview ships records, an offline browser, tests and two adapters. The devel
 
 A material selector might offer **Wood → Softwoods → Sitka spruce → Clear wood, 12% moisture**. Another route could be **Metals → Alloy → Heat treatment → Product form → Thickness interval**. Preserve the source ID and condition when saving a project. Branches can show separate badges for density, elastic constants, thermal response and strength. Users should be able to inspect why a value is missing.
 
-A useful extension would attach a source, license, method, specimen orientation, test temperature, statistical basis and uncertainty to each property. The current EMD reference keys cover part of this need. A small first pull request could add a comparison view that explains why two properties cannot be averaged.
+The preview now classifies individual properties. Priorities include row-specific citations for KittyCAD, independent checks of EMD references and measurements for filament densities. Future records should also capture test method, specimen orientation, temperature, statistical basis, uncertainty and any property-specific rights. A comparison view could flag incompatible test conditions.
 
 ## Where the public edition stops
 

@@ -12,7 +12,25 @@
       "specific_gravity": 0.37,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10100,
-      "rupture_MPa": 60.0
+      "rupture_MPa": 60.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-2bbb28a465a3",
@@ -23,7 +41,25 @@
       "specific_gravity": 0.64,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11900,
-      "rupture_MPa": 103.0
+      "rupture_MPa": 103.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-fd3a2098ee40",
@@ -34,7 +70,25 @@
       "specific_gravity": 0.43,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8500,
-      "rupture_MPa": 59.0
+      "rupture_MPa": 59.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-2a970a2ea131",
@@ -45,7 +99,25 @@
       "specific_gravity": 0.5,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9200,
-      "rupture_MPa": 81.0
+      "rupture_MPa": 81.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-bd63cc5af08c",
@@ -56,7 +128,25 @@
       "specific_gravity": 0.49,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9800,
-      "rupture_MPa": 69.0
+      "rupture_MPa": 69.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-da465bd343b7",
@@ -67,7 +157,25 @@
       "specific_gravity": 0.32,
       "moisture_pct": 12,
       "bending_modulus_MPa": 6400,
-      "rupture_MPa": 47.0
+      "rupture_MPa": 47.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-39aa067ce6c5",
@@ -89,6 +197,60 @@
         "nuLR": 0.338,
         "nuRT": 0.411,
         "nuTL": 0.012714
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -100,7 +262,25 @@
       "specific_gravity": 0.35,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10000,
-      "rupture_MPa": 63.0
+      "rupture_MPa": 63.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-46e8514d488a",
@@ -111,7 +291,25 @@
       "specific_gravity": 0.34,
       "moisture_pct": 12,
       "bending_modulus_MPa": 7600,
-      "rupture_MPa": 47.0
+      "rupture_MPa": 47.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-b714157e4e97",
@@ -122,7 +320,25 @@
       "specific_gravity": 0.48,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10000,
-      "rupture_MPa": 74.0
+      "rupture_MPa": 74.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-4f089d09b549",
@@ -133,7 +349,25 @@
       "specific_gravity": 0.39,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9900,
-      "rupture_MPa": 63.0
+      "rupture_MPa": 63.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-99e85cfd40dc",
@@ -144,7 +378,25 @@
       "specific_gravity": 0.66,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12300,
-      "rupture_MPa": 118.0
+      "rupture_MPa": 118.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-ab7ed7147f32",
@@ -155,7 +407,25 @@
       "specific_gravity": 0.49,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11000,
-      "rupture_MPa": 87.0
+      "rupture_MPa": 87.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-3b889ce1c5a8",
@@ -166,7 +436,25 @@
       "specific_gravity": 0.5,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10300,
-      "rupture_MPa": 85.0
+      "rupture_MPa": 85.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-a7ab75eb2b27",
@@ -177,7 +465,25 @@
       "specific_gravity": 0.35,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8800,
-      "rupture_MPa": 59.0
+      "rupture_MPa": 59.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-ead869cf50de",
@@ -188,7 +494,25 @@
       "specific_gravity": 0.69,
       "moisture_pct": 12,
       "bending_modulus_MPa": 14100,
-      "rupture_MPa": 134.0
+      "rupture_MPa": 134.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-5c3b3c6cc4f2",
@@ -199,7 +523,25 @@
       "specific_gravity": 0.57,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11200,
-      "rupture_MPa": 92.0
+      "rupture_MPa": 92.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-2066ca098139",
@@ -210,7 +552,25 @@
       "specific_gravity": 0.61,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11300,
-      "rupture_MPa": 96.0
+      "rupture_MPa": 96.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-8947103aa772",
@@ -221,7 +581,25 @@
       "specific_gravity": 0.42,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11100,
-      "rupture_MPa": 74.0
+      "rupture_MPa": 74.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-f1369cd5d937",
@@ -232,7 +610,25 @@
       "specific_gravity": 0.5,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8300,
-      "rupture_MPa": 66.0
+      "rupture_MPa": 66.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-2fa792e47281",
@@ -254,6 +650,60 @@
         "nuLR": 0.495,
         "nuRT": 0.718,
         "nuTL": 0.035392
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -265,7 +715,25 @@
       "specific_gravity": 0.39,
       "moisture_pct": 12,
       "bending_modulus_MPa": 7000,
-      "rupture_MPa": 54.0
+      "rupture_MPa": 54.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-767106c285a2",
@@ -276,7 +744,25 @@
       "specific_gravity": 0.58,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9700,
-      "rupture_MPa": 95.0
+      "rupture_MPa": 95.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-e2f2183a8fd2",
@@ -287,7 +773,25 @@
       "specific_gravity": 0.64,
       "moisture_pct": 12,
       "bending_modulus_MPa": 7100,
-      "rupture_MPa": 71.0
+      "rupture_MPa": 71.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-0544d12cbb31",
@@ -298,7 +802,25 @@
       "specific_gravity": 0.38,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8100,
-      "rupture_MPa": 56.0
+      "rupture_MPa": 56.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-ab1bfffab114",
@@ -309,7 +831,25 @@
       "specific_gravity": 0.38,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10300,
-      "rupture_MPa": 72.4
+      "rupture_MPa": 72.4,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-870c99b222f0",
@@ -320,7 +860,25 @@
       "specific_gravity": 0.68,
       "moisture_pct": 12,
       "bending_modulus_MPa": 15700,
-      "rupture_MPa": 125.0
+      "rupture_MPa": 125.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-471a7482766e",
@@ -331,7 +889,25 @@
       "specific_gravity": 0.66,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11000,
-      "rupture_MPa": 92.0
+      "rupture_MPa": 92.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-2b111c703b22",
@@ -342,7 +918,25 @@
       "specific_gravity": 0.48,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12500,
-      "rupture_MPa": 85.0
+      "rupture_MPa": 85.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-eb74edbc4895",
@@ -364,6 +958,60 @@
         "nuLR": 0.292,
         "nuRT": 0.39,
         "nuTL": 0.02245
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -375,7 +1023,25 @@
       "specific_gravity": 0.48,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12300,
-      "rupture_MPa": 90.0
+      "rupture_MPa": 90.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-a31de223d1b6",
@@ -386,7 +1052,25 @@
       "specific_gravity": 0.46,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10300,
-      "rupture_MPa": 82.0
+      "rupture_MPa": 82.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-337f53717350",
@@ -397,7 +1081,25 @@
       "specific_gravity": 0.5,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12600,
-      "rupture_MPa": 87.0
+      "rupture_MPa": 87.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-a20b98d9978f",
@@ -408,7 +1110,25 @@
       "specific_gravity": 0.4,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9400,
-      "rupture_MPa": 59.0
+      "rupture_MPa": 59.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-07a4f8c3a194",
@@ -419,7 +1139,25 @@
       "specific_gravity": 0.4,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8300,
-      "rupture_MPa": 61.0
+      "rupture_MPa": 61.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-86f7f847319b",
@@ -430,7 +1168,25 @@
       "specific_gravity": 0.47,
       "moisture_pct": 12,
       "bending_modulus_MPa": 6100,
-      "rupture_MPa": 61.0
+      "rupture_MPa": 61.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-e8644c145445",
@@ -441,7 +1197,25 @@
       "specific_gravity": 0.35,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8500,
-      "rupture_MPa": 59.0
+      "rupture_MPa": 59.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-a923169c3037",
@@ -463,6 +1237,60 @@
         "nuLR": 0.422,
         "nuRT": 0.53,
         "nuTL": 0.027258
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -474,7 +1302,25 @@
       "specific_gravity": 0.37,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10800,
-      "rupture_MPa": 61.4
+      "rupture_MPa": 61.4,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-9b73c0d98d24",
@@ -485,7 +1331,25 @@
       "specific_gravity": 0.56,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11400,
-      "rupture_MPa": 97.0
+      "rupture_MPa": 97.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-4bd8df845e70",
@@ -496,7 +1360,25 @@
       "specific_gravity": 0.53,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8200,
-      "rupture_MPa": 76.0
+      "rupture_MPa": 76.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-ea5f510c0465",
@@ -507,7 +1389,25 @@
       "specific_gravity": 0.37,
       "moisture_pct": 12,
       "bending_modulus_MPa": 7200,
-      "rupture_MPa": 55.0
+      "rupture_MPa": 55.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-e20db3fbd917",
@@ -518,7 +1418,25 @@
       "specific_gravity": 0.43,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9300,
-      "rupture_MPa": 68.0
+      "rupture_MPa": 68.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-a096ec09d8a2",
@@ -529,7 +1447,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11700,
-      "rupture_MPa": 87.0
+      "rupture_MPa": 87.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-2cb75b62b64a",
@@ -540,7 +1476,25 @@
       "specific_gravity": 0.88,
       "moisture_pct": 12,
       "bending_modulus_MPa": 13700,
-      "rupture_MPa": 127.0
+      "rupture_MPa": 127.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-c75c79d04729",
@@ -562,6 +1516,60 @@
         "nuLR": 0.328,
         "nuRT": 0.382,
         "nuTL": 0.022776
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -584,6 +1592,60 @@
         "nuLR": 0.316,
         "nuRT": 0.469,
         "nuTL": 0.023596
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -606,6 +1668,60 @@
         "nuLR": 0.332,
         "nuRT": 0.384,
         "nuTL": 0.020075
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -617,7 +1733,25 @@
       "specific_gravity": 0.72,
       "moisture_pct": 12,
       "bending_modulus_MPa": 15300,
-      "rupture_MPa": 132.0
+      "rupture_MPa": 132.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-36d57395b303",
@@ -628,7 +1762,25 @@
       "specific_gravity": 0.45,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9200,
-      "rupture_MPa": 79.0
+      "rupture_MPa": 79.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-9c6f70de8034",
@@ -639,7 +1791,25 @@
       "specific_gravity": 0.39,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11900,
-      "rupture_MPa": 74.0
+      "rupture_MPa": 74.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-c6efe8a4c59f",
@@ -650,7 +1820,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12500,
-      "rupture_MPa": 99.0
+      "rupture_MPa": 99.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-e7cc45383cf9",
@@ -672,6 +1860,60 @@
         "nuLR": 0.337,
         "nuRT": 0.458,
         "nuTL": 0.027540000000000002
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -683,7 +1925,25 @@
       "specific_gravity": 0.6,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11700,
-      "rupture_MPa": 114.0
+      "rupture_MPa": 114.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-1d3215502a03",
@@ -694,7 +1954,25 @@
       "specific_gravity": 0.55,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9400,
-      "rupture_MPa": 88.0
+      "rupture_MPa": 88.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-9553daee6198",
@@ -705,7 +1983,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9800,
-      "rupture_MPa": 87.0
+      "rupture_MPa": 87.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-a4982b489b6d",
@@ -716,7 +2012,25 @@
       "specific_gravity": 0.43,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12100,
-      "rupture_MPa": 75.8
+      "rupture_MPa": 75.8,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-41428b20b716",
@@ -727,7 +2041,25 @@
       "specific_gravity": 0.55,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11000,
-      "rupture_MPa": 85.0
+      "rupture_MPa": 85.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-b9939f6428eb",
@@ -738,7 +2070,25 @@
       "specific_gravity": 0.66,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11900,
-      "rupture_MPa": 94.0
+      "rupture_MPa": 94.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-54bab30068a2",
@@ -749,7 +2099,25 @@
       "specific_gravity": 0.75,
       "moisture_pct": 12,
       "bending_modulus_MPa": 15600,
-      "rupture_MPa": 139.0
+      "rupture_MPa": 139.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-5fe54a084104",
@@ -760,7 +2128,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11900,
-      "rupture_MPa": 97.0
+      "rupture_MPa": 97.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-dd0544602b13",
@@ -771,7 +2157,25 @@
       "specific_gravity": 0.52,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9900,
-      "rupture_MPa": 74.0
+      "rupture_MPa": 74.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-dda8aaa01fe6",
@@ -793,6 +2197,60 @@
         "nuLR": 0.28,
         "nuRT": 0.389,
         "nuTL": 0.014924
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -815,6 +2273,60 @@
         "nuLR": 0.337,
         "nuRT": 0.426,
         "nuTL": 0.0332
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -826,7 +2338,25 @@
       "specific_gravity": 0.43,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11700,
-      "rupture_MPa": 88.0
+      "rupture_MPa": 88.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-8455c5a125b7",
@@ -837,7 +2367,25 @@
       "specific_gravity": 0.67,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10400,
-      "rupture_MPa": 91.0
+      "rupture_MPa": 91.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-09e5c3bcb578",
@@ -848,7 +2396,25 @@
       "specific_gravity": 0.38,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8100,
-      "rupture_MPa": 58.0
+      "rupture_MPa": 58.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-3a7a2ba01686",
@@ -859,7 +2425,25 @@
       "specific_gravity": 0.41,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9500,
-      "rupture_MPa": 68.0
+      "rupture_MPa": 68.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-ab5b73f3b64f",
@@ -870,7 +2454,25 @@
       "specific_gravity": 0.54,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11300,
-      "rupture_MPa": 92.0
+      "rupture_MPa": 92.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-64f2731c346f",
@@ -892,6 +2494,60 @@
         "nuLR": 0.347,
         "nuRT": 0.408,
         "nuTL": 0.01386
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -903,7 +2559,25 @@
       "specific_gravity": 0.4,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11400,
-      "rupture_MPa": 74.0
+      "rupture_MPa": 74.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-63cda7473367",
@@ -925,6 +2599,60 @@
         "nuLR": 0.36,
         "nuRT": 0.373,
         "nuTL": 0.030793999999999995
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -947,6 +2675,60 @@
         "nuLR": 0.36,
         "nuRT": 0.373,
         "nuTL": 0.030794
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -958,7 +2740,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10600,
-      "rupture_MPa": 102.0
+      "rupture_MPa": 102.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-66dae588fc3d",
@@ -969,7 +2769,25 @@
       "specific_gravity": 0.48,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9700,
-      "rupture_MPa": 80.0
+      "rupture_MPa": 80.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-5695c065470d",
@@ -980,7 +2798,25 @@
       "specific_gravity": 0.46,
       "moisture_pct": 12,
       "bending_modulus_MPa": 7700,
-      "rupture_MPa": 62.0
+      "rupture_MPa": 62.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-0755e6da09a4",
@@ -991,7 +2827,25 @@
       "specific_gravity": 0.67,
       "moisture_pct": 12,
       "bending_modulus_MPa": 13200,
-      "rupture_MPa": 120.0
+      "rupture_MPa": 120.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-5711477231bf",
@@ -1002,7 +2856,25 @@
       "specific_gravity": 0.72,
       "moisture_pct": 12,
       "bending_modulus_MPa": 14900,
-      "rupture_MPa": 139.0
+      "rupture_MPa": 139.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-c583a85f585c",
@@ -1013,7 +2885,25 @@
       "specific_gravity": 0.69,
       "moisture_pct": 12,
       "bending_modulus_MPa": 13000,
-      "rupture_MPa": 125.0
+      "rupture_MPa": 125.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-abb1455e44e7",
@@ -1024,7 +2914,25 @@
       "specific_gravity": 0.51,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12100,
-      "rupture_MPa": 90.0
+      "rupture_MPa": 90.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-ac9dc203b895",
@@ -1035,7 +2943,25 @@
       "specific_gravity": 0.47,
       "moisture_pct": 12,
       "bending_modulus_MPa": 7900,
-      "rupture_MPa": 61.0
+      "rupture_MPa": 61.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-b61ec8e4c4db",
@@ -1057,6 +2983,60 @@
         "nuLR": 0.372,
         "nuRT": 0.435,
         "nuTL": 0.020081
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1079,6 +3059,60 @@
         "nuLR": 0.392,
         "nuRT": 0.447,
         "nuTL": 0.01998
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1090,7 +3124,25 @@
       "specific_gravity": 0.53,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10300,
-      "rupture_MPa": 90.0
+      "rupture_MPa": 90.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-30381660b34a",
@@ -1101,7 +3153,25 @@
       "specific_gravity": 0.5,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9700,
-      "rupture_MPa": 77.0
+      "rupture_MPa": 77.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-b74466520736",
@@ -1112,7 +3182,25 @@
       "specific_gravity": 0.59,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10300,
-      "rupture_MPa": 75.0
+      "rupture_MPa": 75.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-43db4a1e2a8b",
@@ -1123,7 +3211,25 @@
       "specific_gravity": 0.44,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8500,
-      "rupture_MPa": 72.0
+      "rupture_MPa": 72.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-17e89868d34b",
@@ -1145,6 +3251,60 @@
         "nuLR": 0.341,
         "nuRT": 0.437,
         "nuTL": 0.012948
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1156,7 +3316,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12600,
-      "rupture_MPa": 109.0
+      "rupture_MPa": 109.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-b69acd5ad3ea",
@@ -1178,6 +3356,60 @@
         "nuLR": 0.356,
         "nuRT": 0.428,
         "nuTL": 0.030363
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1189,7 +3421,25 @@
       "specific_gravity": 0.67,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12200,
-      "rupture_MPa": 96.0
+      "rupture_MPa": 96.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-31e58cb7d5c5",
@@ -1200,7 +3450,25 @@
       "specific_gravity": 0.72,
       "moisture_pct": 12,
       "bending_modulus_MPa": 14100,
-      "rupture_MPa": 122.0
+      "rupture_MPa": 122.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-7c83a5165d70",
@@ -1211,7 +3479,25 @@
       "specific_gravity": 0.65,
       "moisture_pct": 12,
       "bending_modulus_MPa": 15000,
-      "rupture_MPa": 117.0
+      "rupture_MPa": 117.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-1188e98b5b03",
@@ -1233,6 +3519,60 @@
         "nuLR": 0.325,
         "nuRT": 0.682,
         "nuTL": 0.02015
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1244,7 +3584,25 @@
       "specific_gravity": 0.53,
       "moisture_pct": 12,
       "bending_modulus_MPa": 11300,
-      "rupture_MPa": 80.0
+      "rupture_MPa": 80.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-53ba9e3c6aaa",
@@ -1255,7 +3613,25 @@
       "specific_gravity": 0.48,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10500,
-      "rupture_MPa": 90.0
+      "rupture_MPa": 90.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-6a25bfd0c0d7",
@@ -1266,7 +3642,25 @@
       "specific_gravity": 0.62,
       "moisture_pct": 12,
       "bending_modulus_MPa": 13900,
-      "rupture_MPa": 123.0
+      "rupture_MPa": 123.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-e3ae30d4de96",
@@ -1277,7 +3671,25 @@
       "specific_gravity": 0.63,
       "moisture_pct": 12,
       "bending_modulus_MPa": 13900,
-      "rupture_MPa": 106.0
+      "rupture_MPa": 106.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-35861635cdc4",
@@ -1288,7 +3700,25 @@
       "specific_gravity": 0.5,
       "moisture_pct": 12,
       "bending_modulus_MPa": 8700,
-      "rupture_MPa": 66.0
+      "rupture_MPa": 66.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-390b34704189",
@@ -1310,6 +3740,60 @@
         "nuLR": 0.485,
         "nuRT": 0.442,
         "nuTL": 0.013113
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1332,6 +3816,60 @@
         "nuLR": 0.355,
         "nuRT": 0.389,
         "nuTL": 0.01794
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1354,6 +3892,60 @@
         "nuLR": 0.378,
         "nuRT": 0.484,
         "nuTL": 0.01628
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1376,6 +3968,60 @@
         "nuLR": 0.329,
         "nuRT": 0.41,
         "nuTL": 0.013072
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1387,7 +4033,25 @@
       "specific_gravity": 0.6,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12000,
-      "rupture_MPa": 103.0
+      "rupture_MPa": 103.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-0ee01d365cd3",
@@ -1398,7 +4062,25 @@
       "specific_gravity": 0.39,
       "moisture_pct": 12,
       "bending_modulus_MPa": 10300,
-      "rupture_MPa": 68.0
+      "rupture_MPa": 68.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-1aaa0ace5d6d",
@@ -1409,7 +4091,25 @@
       "specific_gravity": 0.68,
       "moisture_pct": 12,
       "bending_modulus_MPa": 12300,
-      "rupture_MPa": 105.0
+      "rupture_MPa": 105.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-1e563a28347e",
@@ -1420,7 +4120,25 @@
       "specific_gravity": 0.36,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9600,
-      "rupture_MPa": 65.0
+      "rupture_MPa": 65.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-9d7fe0943592",
@@ -1431,7 +4149,25 @@
       "specific_gravity": 0.69,
       "moisture_pct": 12,
       "bending_modulus_MPa": 13100,
-      "rupture_MPa": 100.0
+      "rupture_MPa": 100.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-1e7914195189",
@@ -1453,6 +4189,60 @@
         "nuLR": 0.426,
         "nuRT": 0.697,
         "nuTL": 0.02255
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     },
     {
@@ -1464,7 +4254,25 @@
       "specific_gravity": 0.44,
       "moisture_pct": 12,
       "bending_modulus_MPa": 9800,
-      "rupture_MPa": 77.0
+      "rupture_MPa": 77.0,
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        }
+      }
     },
     {
       "id": "fpl-117ef3639a63",
@@ -1486,6 +4294,60 @@
         "nuLR": 0.318,
         "nuRT": 0.703,
         "nuTL": 0.016856
+      },
+      "evidence": {
+        "density_kg_m3": {
+          "kind": "derived",
+          "note": "1120 times specific gravity at 12% moisture."
+        },
+        "specific_gravity": {
+          "kind": "published"
+        },
+        "moisture_pct": {
+          "kind": "published"
+        },
+        "bending_modulus_MPa": {
+          "kind": "published"
+        },
+        "rupture_MPa": {
+          "kind": "published"
+        },
+        "estimated_LRT.EL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ER_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.ET_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GLR_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GRT_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.GTL_MPa": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuLR": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuRT": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        },
+        "estimated_LRT.nuTL": {
+          "kind": "estimate",
+          "note": "Clear wood L/R/T model at 12% moisture."
+        }
       }
     }
   ]
